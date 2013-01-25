@@ -8,32 +8,6 @@
 6. Models
 7. Collections
 
-# Getting started
-
-## Create a project
-
-To create new project, run command:
-
-```
-$ wonkajs project demo
-```
-
-## Run server
-
-To run wonkajs server and verify that's working, just must run inside the project folder:
-
-```
-$ wonkajs server
-```
-
-## First application
-
-To create an app, is necessary be on the project folder and run the app command:
-
-```
-$ wonkajs app appdemo
-```
-
 ## Internacionalization (i18n)
 
 To generate language files:
