@@ -2,7 +2,7 @@
 
 ## Create a project
 
-First step is create new project, to have fun, run command:
+First step is create a new project:
 
 ```
 $ wonkajs project demo
