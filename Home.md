@@ -1,7 +1,7 @@
 # WELCOME TO WONKAJS WIKI
 
-1. [Install and configure|Install-and-configure]
-2. [First application|First-application]
+1. [Install and configure][Install-and-configure]
+2. [First application][First-application]
 3. Applications
 4. Templates
 5. Views
