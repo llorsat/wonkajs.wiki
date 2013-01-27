@@ -26,6 +26,11 @@ to:
 <h1>{{ __ "I'm running!" }}</h1>
 ```
 
+Also if you need to locale any string on any javascript file, you can do it with:
+
+```
+__('String to locale')
+```
 Then you can generate the language files, typing:
 
 ```
