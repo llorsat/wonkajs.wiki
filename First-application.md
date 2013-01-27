@@ -24,6 +24,17 @@ With this command we launch a server on port 9300 by default, but you can change
 $ wonkajs server 9700
 ```
 
+Visit your project on:
+
+```
+http://localhost:9300
+```
+
+or in their case:
+
+```
+http://localhost:9700
+```
 
 ## First application
 
@@ -33,7 +44,7 @@ To create an app, is necessary be on the project folder and run the app command:
 $ wonkajs app books
 ```
 
-When an app is created, a route links the Main view with a url.
+When this command run, a router links the Main view on application with a url.
 
 The nomenclature is similar to:
 
@@ -41,14 +52,26 @@ The nomenclature is similar to:
 /#books -> books.views.Main
 ```
 
-When the app is more complex than one level:
+When the app is more complex than one level you can create it typing:
+
+```
+$ wonkajs app books science
+```
+
+And the router will build:
 
 ```
 /#books/science -> books.science.views.Main
 ```
 
-So after app creation you can type on your browser something like this:
+So finally you can visit your new application on:
 
 ```
 http://localhost:9300/#books
+```
+
+Or in their case:
+
+```
+http://localhost:9300/#books/science
 ```
