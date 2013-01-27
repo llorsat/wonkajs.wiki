@@ -1,22 +1,54 @@
+## Set language
 
-## Internacionalization (i18n)
+Wonka.js has an internationalization engine, implement it is so easiest, all you have to do is add a language on the package.json file:
 
-To generate language files:
+```
+...
+  "i18n": {
+    "languages": [
+      "en",
+      "es"
+    ],
+...
+```
+
+After this, you can edit any template, for example **root/templates/main.html**, edit the next code:
+
+```
+<h1>I'm running!</h1>
+```
+
+to:
+
+```
+<h1>{{ __ "I'm running!" }}</h1>
+```
+
+Then you can generate the language files, typing:
 
 ```
 $ wonkajs i18n
 ```
 
-This command will find string on html and javascript file to localize.
-
-To get this works, you must declare your string on javascript files with function **__**, for example:
+This command will find string on html and javascript file to locale, then on folder languages you can find the json files with string, if you want to traslate from english to spanish, you'll must need edit the file **es.json**, for example:
 
 ```
-var message = __('String to locale');
+{
+  "I'm running!": "Estoy corriendo!"
+}
+```
+Now visit your project on:
+
+```
+http://localhost:9300
 ```
 
-Or if you want to locale any string on any template, just use the handlebars helper:
+If you have installed firebug, you'll can type:
 
 ```
-<p>{{ __ "String to locale" }}</p>
+setLanguage('es')
 ```
+
+And now you can reload your browser and you'll see that the title now says "Estoy corriendo!".
+
+That's all, if you want to implements a combobox or links to change the language of your project, you'll need to implements on any place the function **setLanguage** and inmediatly reload the page **location.href = "/"**.
