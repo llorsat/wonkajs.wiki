@@ -12,6 +12,8 @@ Wonka.js has an internationalization engine, implement it is so easiest, all you
 ...
 ```
 
+##Locale strings
+
 After this, you can edit any template, for example **root/templates/main.html**, edit the next code:
 
 ```
@@ -43,6 +45,8 @@ Now visit your project on:
 http://localhost:9300
 ```
 
+## Testing
+
 If you have installed firebug, you'll can type:
 
 ```
@@ -51,4 +55,6 @@ setLanguage('es')
 
 And now you can reload your browser and you'll see that the title now says "Estoy corriendo!".
 
-That's all, if you want to implements a combobox or links to change the language of your project, you'll need to implements on any place the function **setLanguage** and inmediatly reload the page **location.href = "/"**.
+## How implements on real world project
+
+If you want to implements a combobox or links to change the language of your project, you'll need to implements on any place the function **setLanguage** and inmediatly reload the page **location.href = "/"**.
