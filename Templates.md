@@ -9,8 +9,6 @@ Wonkajs templates use handlebars templates, so you can read about handlebars her
 This templates is an example of template that you can build on wonkajs:
 
 ```
-!html
-
 <script type="text/x-handlebars-template" id="root-main-template">
   <div class="wjs-header">
     <h1>
