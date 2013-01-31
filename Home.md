@@ -1,7 +1,7 @@
 # WELCOME TO WONKAJS WIKI
 
 1. [Install and configure](https://github.com/llorsat/wonkajs/wiki/Install-and-configure)
-2. [First application](https://github.com/llorsat/wonkajs/wiki/First-application)
+2. [First application](https://github.com/llorsat/wonkajs/wiki/Getting-started)
 3. Applications
 4. Templates
 5. Views
