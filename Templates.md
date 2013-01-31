@@ -1,4 +1,4 @@
-On wonkajs application there's a folder named templates that contains initially the file main.html.
+On wonkajs applications' contains a folder named templates that contains initially the file main.html.
 
 main.html is an example of template, on this folder you must put all templates for this module. Is neccessary, because wonkajs read the templates folder for each application to include there templates on the index.html for build them on the fly.
 
