@@ -1,4 +1,4 @@
-# WELCOME TO WONKAJS WIKI
+# Welcome to wonka.js Documentation
 
 1. [Install and configure](https://github.com/llorsat/wonkajs/wiki/Install-and-configure)
 2. [Getting started](https://github.com/llorsat/wonkajs/wiki/Getting-started)
