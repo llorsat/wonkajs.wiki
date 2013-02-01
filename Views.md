@@ -24,3 +24,43 @@ views.Main = Bb.View.extend({
   }
 });
 ```
+
+The function ```me.$html()``` is an equivalent of ```me.$el.html()```.
+
+So, we've wrote many equivalent functions for common query functions on jquery that are used by backbone, the list are:
+
+* .$html -> .$el.html
+* .$children -> .$el.children
+* .$parent -> .$el.parent
+* .$trigger -> .$el.trigger
+
+Other important things on views are the events, for example:
+
+You can define many events on the events element on backbone views object.
+
+```
+views.Main = Bb.View.extend({
+  ...
+  events: {
+    'click #apply-button': 'onApply',
+    'change #options': 'onChangeOptions',
+    'dblclick #cancel-button': 'onCancel',
+    'submit #search-form': 'onSearch'
+  },
+  initialize: function() {
+    ...
+  },
+  onApply: function(e) {
+    //Your code to handle click here
+  },
+  onChangeOptions: function(e) {
+    //Your code to handle change here
+  },
+  onCancel: function(e) {
+    //Your code to handle double click here
+  },
+  onSearch: function(e) {
+    //Your code to handle submit here
+  }
+});
+```
