@@ -2,7 +2,7 @@
 
 To run wonkajs you must have installed node.js and npm:
 
-[Install node.js](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
+[Follow the instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
 # Install
 
