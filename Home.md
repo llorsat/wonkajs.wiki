@@ -1,4 +1,4 @@
-## Welcome to wonka.js Documentation
+## Welcome to wonka.js documentation
 
 > Frontend framework for backend developers
 
