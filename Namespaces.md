@@ -1,4 +1,4 @@
-Wonka.js is a framework for backend developers, so on this framework you can use the awesome namespaces for create modules of your project.
+Wonka.js is a framework for backend developers, so on this framework you can use the awesome namespaces for create modules on your project.
 
 ### How it works?
 
