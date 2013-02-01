@@ -1,0 +1,57 @@
+Wonka.js is a framework for backend developers, so on this framework you can use the awesome namespaces for create modules of your project.
+
+### How it works?
+
+Well, you have on your application the **init.js** file that is defines a folder as a module.
+
+Another files that you have are the views, collections and models, these three files have all the code inside a global function that runs when the file is imported and has as argument the namespace object:
+
+```
+(function(namespace) {
+  // code here
+})(root);
+```
+
+What we do is pass on the function the namespace structure, for example if we have an application called root, what wonka.js does is define on window object the new object root that has the attributes views, collections and models that are the same names of the files on each application.
+
+```javascript
+window = {
+  ...
+  root = {
+    views: {},
+    models: {},
+    collections: {}
+  },
+  ...
+}
+```
+
+When you do on the views files:
+
+```javascript
+(function(namespace) {
+
+  //Line below get the views attributes of root object on window global object
+  var views = namespace.views;
+  
+  //Line below add the object Main to the views object on root object on window global object
+  views.Main = Bb.View.extend({}); 
+
+})(root);
+```
+
+With this the the window object, will looks like:
+
+```
+window = {
+  ...
+  root = {
+    views: {
+      Main: {}
+    },
+    models: {},
+    collections: {}
+  },
+  ...
+}
+```
