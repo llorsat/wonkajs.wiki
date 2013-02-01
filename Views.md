@@ -1,6 +1,6 @@
 One component of wonka.js applications are views that are used for manage the models and/or collections for paint data into the templates. If you want a reference, is like a controller on MVC paradigm.
 
-For example a common root view on whatever application, needs the method initialize, render and other attributes. For example:
+For example a common root view on whatever application, needs the method initialize, render and other attributes.
 
 ```javascript
 views.Main = Bb.View.extend({
