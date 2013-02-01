@@ -40,7 +40,7 @@ When you do on the views files:
 })(root);
 ```
 
-With this the the window object, will looks like:
+With this the window object, will looks like:
 
 ```
 window = {
