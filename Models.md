@@ -24,3 +24,11 @@ models.Person = Bb.Model.extend({
 });
 ```
 
+To implement it, you can generate an instance of this model, for example:
+
+```javascript
+
+var model = new models.Person();
+```
+
+For more information about models, read the [backbone.js documentation](http://backbonejs.org).
