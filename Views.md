@@ -64,3 +64,5 @@ views.Main = Bb.View.extend({
   }
 });
 ```
+
+For more information about views, you can read the [backbone.js documentation](http://backbonejs.org).
