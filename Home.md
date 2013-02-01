@@ -4,7 +4,7 @@
 
 1. [Install and configure](https://github.com/llorsat/wonkajs/wiki/Install-and-configure)
 2. [Getting started](https://github.com/llorsat/wonkajs/wiki/Getting-started)
-3. [Applications](https://github.com/llorsat/wonkajs/wiki/Applications)
+3. [Applications](https://github.com/llorsat/wonkajs/wiki/Application)
 4. [Templates](https://github.com/llorsat/wonkajs/wiki/Templates)
 5. [Views](https://github.com/llorsat/wonkajs/wiki/Views)
 6. [Models](https://github.com/llorsat/wonkajs/wiki/Models)
