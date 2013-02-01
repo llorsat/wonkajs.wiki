@@ -5,7 +5,7 @@ With models you can allocate one set of information or form a collection, the co
 So if you want to define a model:
 
 ```javascript
-models.Book = Bb.Model.extend({
+models.Person = Bb.Model.extend({
   defaults: {
     first_name: 'Juan',
     last_name: 'Purata',
