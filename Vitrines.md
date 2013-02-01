@@ -12,10 +12,10 @@ createVitrine
 
 ```
 options (hash):
-* vitrineId (string) ex: 'window-container-id'
-* vitrineTitle (string) ex: 'Window title'
-* vitrineHeight (string, optional) default: '460px'
-* vitrineWidth (string, optional) default: '750px'
+  vitrineId (string) ex: 'window-container-id'
+  vitrineTitle (string) ex: 'Window title'
+  vitrineHeight (string, optional) default: '460px'
+  vitrineWidth (string, optional) default: '750px'
 callback (function)
 ```
 
