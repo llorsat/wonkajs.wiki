@@ -15,6 +15,7 @@ options (hash):
 * vitrineTitle (string) ex: 'Window title'
 * vitrineHeight (string, optional) default: '460px'
 * vitrineWidth (string, optional) default: '750px'
+
 callback (function)
 
 #### Example
