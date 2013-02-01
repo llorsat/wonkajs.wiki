@@ -4,7 +4,7 @@ Wonka.js is a framework for backend developers, so on this framework you can use
 
 Well, you have on your application the **init.js** file that is defines a folder as a module.
 
-Another files that you have are the views, collections and models, these three files have all the code inside a global function that runs when the file is imported and has as argument the namespace object:
+Another files that you have are the views, collections and models, these three files have all the code inside a global function that runs when the file is imported and has as argument the namespace object, this to emulate the namespaces that are allowed on many backend programming languages:
 
 ```
 (function(namespace) {
@@ -55,3 +55,5 @@ window = {
   ...
 }
 ```
+
+That's it, now don't forget instance the views, collections and models attributes on module namespace on your files.
