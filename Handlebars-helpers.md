@@ -2,7 +2,6 @@ Here are some many handlebars helpers:
 
 ### Number format
 
-Implements:
 ```html
 {{ number_format 9999 2 }}
 ```
