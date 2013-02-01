@@ -19,10 +19,13 @@ var people = new collections.People();
 To add an model, you can do:
 
 ```
-people.add({
+people.add([{
   first_name: 'Josue',
   last_name: 'Camara'
-});
+}, {
+  first_name: 'Vicente',
+  last_name: 'Mendoza'
+}]);
 ```
 
 To get all collection:
