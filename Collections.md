@@ -33,3 +33,5 @@ To get all collection:
 ```
 console.log(people.toJSON());
 ```
+
+For more information, read the [backbone.js documentation](http://backbonejs.org).
