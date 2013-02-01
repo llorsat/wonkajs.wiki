@@ -56,4 +56,4 @@ window = {
 }
 ```
 
-That's it, now don't forget instance the views, collections and models attributes on module namespace on your files.
+That's it, now don't forget instance the views, collections and models attributes on module namespace to read and write new backbone objects.
