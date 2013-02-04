@@ -2,9 +2,9 @@ Wonka.js is a framework for backend developers, so on this framework you can use
 
 ### How it works?
 
-Well, you have on your application the **init.js** file that is defines a folder as a module.
+On your application directory you have the **init.js** file that defines a folder as a module.
 
-Another files that you have are the views, collections and models, these three files have all the code inside a global function that runs when the file is imported and has as argument the namespace object, this to emulate the namespaces that are allowed on many backend programming languages:
+Another files that you have are the views, collections and models, these three files have all the code, inside a global function that runs when the file is loaded, this function has as argument the namespace object, this is the way we emulate the namespaces that are allowed on many backend programming languages:
 
 ```
 (function(namespace) {
@@ -12,7 +12,7 @@ Another files that you have are the views, collections and models, these three f
 })(root);
 ```
 
-What we do is pass on the function the namespace structure, for example if we have an application called root, what wonka.js does is define on window object the new object root that has the attributes views, collections and models that are the same names of the files on each application.
+What we do is pass on the function the namespace structure, for example if we have an application called root, what wonka.js does is define on the window object the new object root that has the attributes views, collections and models that are the same names of the files on each application.
 
 ```javascript
 window = {
@@ -26,28 +26,28 @@ window = {
 }
 ```
 
-When you do on the views files:
+When you do add a new view on the views.js file:
 
 ```javascript
 (function(namespace) {
 
-  //Line below get the views attributes of root object on window global object
+  //Line below get the views attributes of root object
   var views = namespace.views;
   
-  //Line below add the object Main to the views object on root object on window global object
+  //Line below add the object Main to the views object on root object
   views.Main = Bb.View.extend({}); 
 
 })(root);
 ```
 
-With this the window object, will looks like:
+As result the window object now looks like:
 
 ```
 window = {
   ...
   root = {
     views: {
-      Main: {}
+      Main: Bb.View.extend({})
     },
     models: {},
     collections: {}
@@ -56,4 +56,4 @@ window = {
 }
 ```
 
-That's it, now don't forget instance the views, collections and models attributes on module namespace to read and write new backbone objects.
+That's it, now don't forget instance the views, collections and models attributes on module namespace to read and/or write new backbone objects.
