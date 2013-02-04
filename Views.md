@@ -6,8 +6,10 @@ For example a common root view on whatever application, needs the method initial
 views.Main = Bb.View.extend({
   /*This is the place where the view will be painted*/
   el: '#container', 
-  /*The name of the template, by convention the name of templates are:
-      applicationName-fileName-template*/
+  /*The name of the template, by convention:
+      {{ applicationName }}-{{ fileName }}-template
+    On each views.js exista function getTemplate that receive as param the fileName as string.
+  */
   templates: getTemplate('main'), 
   initialize: function() {
     //initialize your view and execute the render method
@@ -27,7 +29,7 @@ views.Main = Bb.View.extend({
 
 The function ```me.$html()``` is an equivalent of ```me.$el.html()```.
 
-So, we've wrote many equivalent functions for common query functions on jquery that are used by backbone, the list are:
+Wonka.js has many equivalent functions for common query functions on jquery that are used by backbone, the list of equivalents are:
 
 * .$html -> .$el.html
 * .$children -> .$el.children
@@ -36,7 +38,7 @@ So, we've wrote many equivalent functions for common query functions on jquery t
 
 Other important things on views are the events, for example:
 
-You can define many events on the events element on backbone views object.
+You can define many events on the backbone view object.
 
 ```
 views.Main = Bb.View.extend({
