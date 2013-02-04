@@ -31,4 +31,4 @@ To implement it, you can generate an instance of this model, for example:
 var model = new models.Person();
 ```
 
-For more information about models, read the [backbone.js documentation](http://backbonejs.org).
+For more information about models, you can read the [backbone.js documentation](http://backbonejs.org).
