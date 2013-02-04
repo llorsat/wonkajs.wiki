@@ -15,4 +15,3 @@
 11. [Add javascript 3th party libraries](https://github.com/llorsat/wonkajs/wiki/3thpartyjs)
 12. [Production](https://github.com/llorsat/wonkajs/wiki/production)
 13. [Vitrines = windows](https://github.com/llorsat/wonkajs/wiki/vitrines)
-14. [Authentication](https://github.com/llorsat/wonkajs/wiki/Authentication)
