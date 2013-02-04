@@ -1,4 +1,4 @@
-Wonka.js has the feature to allows to include 3th party javascript libraries, include them is easy, just add your files on **libraries** folder and add to your package.json on libraries section your libraries without js extension:
+Wonka.js allows to include 3th party javascript libraries, include them is easy, just add your files on **libraries** folder and add to your package.json on libraries section your libraries name without js extension:
 
 ```javascript
 ...
@@ -9,4 +9,4 @@ libraries: [
 ...
 ```
 
-The libraries are loaded on order declared by the package.json.
+Considere that libraries will be loaded on order declared into **package.json** file.
