@@ -34,4 +34,4 @@ To get all collection:
 console.log(people.toJSON());
 ```
 
-For more information, read the [backbone.js documentation](http://backbonejs.org).
+For more information about collections, you can read the [backbone.js documentation](http://backbonejs.org).
