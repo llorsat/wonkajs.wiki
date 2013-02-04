@@ -1,6 +1,6 @@
 ## Set language
 
-Wonka.js has an internationalization engine, implement it is so easiest, all you have to do is add a language on the package.json file:
+Wonka.js has an internationalization engine, implement it is so easiest, all you have to do is add a language on the **package.json** file:
 
 ```
 ...
@@ -37,7 +37,7 @@ Then you can generate the language files, typing:
 $ wonkajs i18n
 ```
 
-This command will find string on html and javascript file to locale, then on folder languages you can find the json files with string, if you want to traslate from english to spanish, you'll must need edit the file **es.json**, for example:
+This command will find string on html and javascript file to locale, then on folder **languages** you can find the json files with string, if you want to traslate from english to spanish, you'll must need edit the file **es.json**, for example:
 
 ```
 {
