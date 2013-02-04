@@ -1,12 +1,10 @@
-To deploy your project, we recommend compress the project and upload to a server ready to display static content.
-
-To deploy your project, just need to run:
+For production we recommend compress the project and upload to a server ready to display static content.
 
 ```sh
 $ wonkajs deploy
 ```
       
-With this command, will be created a deploy folder, that will has the files:
+With this command, wonka.js will create a folder named **deploy**, that will has the files:
 
 ```
 index.html
