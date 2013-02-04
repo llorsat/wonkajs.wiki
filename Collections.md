@@ -1,4 +1,4 @@
-Another component that's necessary is the collections, think about collections as an array of models.
+Another component necessary is the collections, think about collections as a models array.
 
 For example, you could define a collection:
 
@@ -8,7 +8,7 @@ collections.People = Bb.Collection.extend({
 });
 ```
 
-Basic use is just define a model for this collection, it means that you're defining the structure of data that our collections will got.
+The basic use is just set a model for the collection, it means that you're defining the kind of structures that our collections will store.
 
 To instance this collection:
 
@@ -16,7 +16,7 @@ To instance this collection:
 var people = new collections.People();
 ```
 
-To add an model, you can do:
+To add an object or a set of objects, you can do:
 
 ```
 people.add([{
