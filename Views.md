@@ -6,9 +6,9 @@ For example a common root view on whatever application, needs the method initial
 views.Main = Bb.View.extend({
   /*This is the place where the view will be painted*/
   el: '#container', 
-  templates: getTemplate('main'), 
   /*The name of the template, by convention the name of templates are:
       applicationName-fileName-template*/
+  templates: getTemplate('main'), 
   initialize: function() {
     //initialize your view and execute the render method
     //By convention, always at start of any function you'll must define me variable as this
