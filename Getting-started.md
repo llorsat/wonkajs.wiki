@@ -2,7 +2,7 @@
 
 ## Create a project
 
-First step is create a new project:
+First step is the new project creation:
 
 ```
 $ wonkajs project demo
@@ -12,7 +12,7 @@ This will create a project template that you can use as base for many kinds of w
 
 ## Run server
 
-To run wonkajs server and verify that's working, just must run inside the project folder:
+To run wonkajs server and verify that is working, just must run inside the project folder:
 
 ```
 $ wonkajs server
@@ -44,7 +44,7 @@ To create an app, is necessary be on the project folder and run the app command:
 $ wonkajs app books
 ```
 
-When this command run, a router links the Main view on application with a url.
+When this command is runned, a router links the Main view on application with an url.
 
 The nomenclature is similar to:
 
@@ -52,19 +52,19 @@ The nomenclature is similar to:
 /#books -> books.views.Main
 ```
 
-When the app is more complex than one level you can create it typing:
+When the app is more complex than one level you could create it, typing on your shell:
 
 ```
 $ wonkajs app books science
 ```
 
-And the router will build:
+And the router would be:
 
 ```
 /#books/science -> books.science.views.Main
 ```
 
-So finally you can visit your new application on:
+Finally you can visit your new application on:
 
 ```
 http://localhost:9300/#books
