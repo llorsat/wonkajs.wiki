@@ -29,7 +29,5 @@ When you create an application, each files does:
 
 ## Demo app
 
-Let's inspect the way to implements an application, let's do an app consuming the twitter api.
-
-First we need the url to call for twitter statuses, this is:
+Let's inspect the way to implements an application, let's do an todo app.
 
