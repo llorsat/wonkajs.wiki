@@ -65,7 +65,7 @@ The first thing to build our todo app is prepare the template, on your new appli
 Let's create another file into templates folder called **todo.html**, this will be used as template for the tasks that we'll display on the todo list. The content must looks like below:
 
 ```html
-<script type="text/x-handlebars-template" id="root-todo-template">
+<script type="text/x-handlebars-template" id="todos-todo-template">
   <input class="toggle" type="checkbox" name="" value="" {{# if completed }}checked{{/ if }}> 
   <span class="task">{{ title }}</span>
 </script>
