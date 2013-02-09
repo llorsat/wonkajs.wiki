@@ -45,7 +45,7 @@ The first thing to build our todo app is prepare the template, on your new appli
 
 At this moment we have the template to display an input text field and the **ul** container when we will append the todos one by one.
 
-Now, let's create another file into templates folder called **todo.html**, this will be used as template for the tasks that we'll display on the todo list. The content must looks like below:
+Now, let's create another file into templates folder called **todo.html**, this will be used as template for the tasks that we'll display on the todo list.
 
 ```html
 <script type="text/x-handlebars-template" id="todos-todo-template">
