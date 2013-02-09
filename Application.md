@@ -115,7 +115,7 @@ Now we write the views.js file that manage the main template:
   var ENTER_KEY = 13;
 
   var getTemplate = function(name) {
-    return hbs.compile($('#root-' + name + '-template').html());
+    return hbs.compile($('#todos-' + name + '-template').html());
   }
 
   views.Main = Bb.View.extend({
