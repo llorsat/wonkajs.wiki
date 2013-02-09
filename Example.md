@@ -196,3 +196,10 @@ We need the view for each todo on the list:
 
 })(todos);
 ```
+
+Finally visit you application:
+
+```
+http://localhost:9300/#todos
+```
+
