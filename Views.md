@@ -26,10 +26,11 @@ views.Main = Bb.View.extend({
 });
 ```
 
-The function ```me.$html()``` is not just an equivalent of ```me.$el.html()```, this function fill the container with html, but this method resolve a problem when you make that two views use the same container.
+The function ```me.$html()``` is an equivalent of ```me.$el.html()```.
 
-Wonka.js has many equivalent functions for common query functions on jquery that are used by backbone, the list of equivalents are:
+Wonka.js has many other equivalent functions for common query functions on jquery that are used by backbone, the list of equivalents are:
 
+* .$html -> .$el.html
 * .$children -> .$el.children
 * .$parent -> .$el.parent
 * .$trigger -> .$el.trigger
