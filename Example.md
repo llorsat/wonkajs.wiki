@@ -2,12 +2,12 @@
 
 Before than this explanation, we recommend you read the next topics:
 
-* [Applications](https://github.com/llorsat/wiki/Application)
-* [Templates](https://github.com/llorsat/wiki/Templates)
-* [Views](https://github.com/llorsat/wiki/Views)
-* [Models](https://github.com/llorsat/wiki/Models)
-* [Collections](https://github.com/llorsat/wiki/Collections)
-* [Routers](https://github.com/llorsat/wiki/Routers)
+* [Applications](https://github.com/llorsat/wonkajs/wiki/Application)
+* [Templates](https://github.com/llorsat/wonkajs/wiki/Templates)
+* [Views](https://github.com/llorsat/wonkajs/wiki/Views)
+* [Models](https://github.com/llorsat/wonkajs/wiki/Models)
+* [Collections](https://github.com/llorsat/wonkajs/wiki/Collections)
+* [Routers](https://github.com/llorsat/wonkajs/wiki/Routers)
 
 When we explain more deeply each concept.
 
