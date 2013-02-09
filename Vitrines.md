@@ -46,4 +46,4 @@ On your Configuration View on the application root, you must do:
 
 And all the rest you've read to fill the template and render.
 
-Don't run fast, to run vitrines, you need add to the index.html the div with the id **vitrine-footer**, before the body tag end.
+Don't run fast, to run vitrines, you need add to the index.html the div with the id **vitrine-footer** at the end of file.
