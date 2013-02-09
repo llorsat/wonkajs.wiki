@@ -9,11 +9,11 @@ Before than this explanation, we recommend you read the next topics:
 * [Collections](https://github.com/llorsat/wonkajs/wiki/Collections)
 * [Routers](https://github.com/llorsat/wonkajs/wiki/Routers)
 
-When we explain more deeply each concept.
+Where we explain more deeply each concept.
 
 ===
 
-Let's inspect the way to create an little todo app.
+Ok, now let's inspect the way to create an little todo project.
 
 The first thing is create a project:
 
@@ -58,9 +58,9 @@ The first thing to build our todo app is prepare the template, on your new appli
 </script>
 ```
 
-At this moment we have the template to display an input text field and the **ul** container when we will append the todos one by one.
+At this moment we have the template to display an input text field and the **ul** container where we will append the todos one by one.
 
-Now, let's create another file into templates folder called **todo.html**, this will be used as template for the tasks that we'll display on the todo list.
+Now, let's create another file into templates folder called **todo.html**, this will be used as template for the tasks that we'll display on the todo list container.
 
 ```html
 <script type="text/x-handlebars-template" id="todos-todo-template">
@@ -83,7 +83,7 @@ The collections.js file content:
     model: models.Todo
   });
 
-})(root);
+})(todos);
 ```
 
 The models.js file content:
@@ -99,10 +99,10 @@ The models.js file content:
     }
   });
 
-})(root);
+})(todos);
 ```
 
-Our model has an attribute defaults that define default values for our model when is created, completed is a flag that starts on false, because the tasks wouldn't be completed when are created.
+Our model has an attribute defaults that define default values for our model when is created, completed is a flag that starts on false, because the tasks wouldn't be completed when are created, don't you think?.
 
 Now we write the views.js file that manage the main template:
 
@@ -127,8 +127,7 @@ Now we write the views.js file that manage the main template:
     initialize: function() {
       var me = this;
       me.collection = new collections.Todos();
-      //We set a listener to catch the add trigger on the collection to the method
-      //onRenderTodo that exists on our view.
+      //We set a listener to catch the add trigger on the collection to the method onRenderTodo that exists on our view.
       me.listenTo(me.collection, 'add', me.onRenderTodo);
       me.counter = 0;
       me.render();
@@ -155,7 +154,7 @@ Now we write the views.js file that manage the main template:
     //With this method when you add any model to the collection we paint the new task on #todo-list selector
     onRenderTodo: function(todo) {
       var me = this;
-      //Here we call the view Todo, that we define on future and execute render to paint on #todo-list selector.
+      //Here we call the view Todo, that we will define on future and execute render to append on #todo-list selector.
       var todoView = new views.Todo({model: todo});
       me.$('#todo-list').append(todoView.render().$el);
     }
@@ -173,20 +172,20 @@ We need the view for each todo on the list:
   //We set a new Todo view on views object
   views.Todo = Bb.View.extend({
     tagName: 'li', //We define that our todo will be a li tag
-    template: getTemplate('todo'), //We get the todo template that we defined on out todo.html file
+    template: getTemplate('todo'), //We get the todo template that we defined on todo.html file
     events: {
-      'click .toggle': 'onToggle' //Set the event click on element .toggle on out view
+      'click .toggle': 'onToggle' //Set the event click on element .toggle on this view
     },
     render: function() {
       var me = this;
       me.$html(me.template(me.model.toJSON())); //We fill the template with the todo model content
-      return me; //Return me to paint on the selector when the parent view wants.
+      return me; //Return this view to paint wherever the parent view wants.
     },
     //When you click on checkbox, we update the model and the todo li element
     onToggle: function(e) {
       var me = this;
       var target = me.$(e.currentTarget);
-      me.model.set('completed', target.prop('checked')); //updating attribute completed
+      me.model.set('completed', target.prop('checked')); //updating attribute completed on todo model
       if (target.prop('checked')) {
         me.$('.task').css('text-decoration', 'line-through');
       } else {
