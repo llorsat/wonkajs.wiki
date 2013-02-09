@@ -3,10 +3,11 @@
 Before than this explanation, we recommend you read the next topics:
 
 * [Applications](https://github.com/llorsat/wiki/Application)
-* [Views](https://github.com/llorsat/wiki/views)
-* [Models](https://github.com/llorsat/wiki/models)
-* [Collections](https://github.com/llorsat/wiki/collections)
-* [Routers](https://github.com/llorsat/wiki/routers)
+* [Templates](https://github.com/llorsat/wiki/Templates)
+* [Views](https://github.com/llorsat/wiki/Views)
+* [Models](https://github.com/llorsat/wiki/Models)
+* [Collections](https://github.com/llorsat/wiki/Collections)
+* [Routers](https://github.com/llorsat/wiki/Routers)
 
 When we explain more deeply each concept.
 
