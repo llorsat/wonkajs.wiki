@@ -4,8 +4,6 @@ For example a common root view on whatever application, needs the method initial
 
 ```javascript
 views.Main = Bb.View.extend({
-  /*This is the place where the view will be painted*/
-  el: '#container', 
   /*The name of the template, by convention:
       {{ applicationName }}-{{ fileName }}-template
     On each views.js exista function getTemplate that receive as param the fileName as string.
@@ -23,6 +21,7 @@ views.Main = Bb.View.extend({
     var args = {};
     //Get the el as selector and fill with the generated template html
     me.$html(me.template(args));
+    return me;
   }
 });
 ```
