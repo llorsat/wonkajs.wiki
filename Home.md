@@ -13,7 +13,7 @@
 9. [Collections](https://github.com/llorsat/wonkajs/wiki/Collections)
 10. [Routers](https://github.com/llorsat/wonkajs/wiki/Routers)
 11. [Internationalization](https://github.com/llorsat/wonkajs/wiki/Internationalization)
-12. [Stylesheets and images](https://github.com/llorsat/wonkajs/wiki/images-and-stylesheets)
+12. [Fonts, images and stylesheets](https://github.com/llorsat/wonkajs/wiki/Fonts, images and stylesheets)
 13. [Add javascript 3th party libraries](https://github.com/llorsat/wonkajs/wiki/3thpartyjs)
 14. [Production](https://github.com/llorsat/wonkajs/wiki/production)
 15. [Vitrines = windows](https://github.com/llorsat/wonkajs/wiki/vitrines)
