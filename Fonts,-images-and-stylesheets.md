@@ -1,4 +1,4 @@
-On wonka.js projects, there's a folder called stylesheets, this folder contains all the less files and images on **images** folder.
+On wonka.js projects, there's a folder called stylesheets, this folder contains all the less files, images on **images** folder and fonts on **fonts** folder.
 
 # LESS files
 
