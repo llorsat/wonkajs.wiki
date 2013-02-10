@@ -16,3 +16,28 @@ languages
 ```
 
 Upload this folder to any server path, and points your web server to this path and your application will works.
+
+## deploy with dotcloud.com
+
+If you want a quick solution for upload your wonkajs project, all you have to do is install dotcloud, visit the website to install and get your key: http://dotcloud.com
+
+Before to configure your dotcloud, to upload your project all you have to is just on your deploy folder, write a file **dotcloud.yml** with this content:
+
+```
+www:
+  type: static
+```
+
+On your deploy folder, run the command to create the project on dotcloud:
+
+```
+dotcloud create example
+```
+
+and then:
+
+```
+$ dotcloud push .
+```
+
+That's it, you would visit your project on the url that dotcloud returns.
