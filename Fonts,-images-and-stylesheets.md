@@ -10,14 +10,30 @@ The file **ui.less** is the main file, where if you add another stylesheets, all
 
 #Images
 
-If you want to import images into less files just have to use the variable base-url:
+If you want to import images into less files just have to use the variable images-route:
 
 ```css
-background: url("@{base-url}/logo.png");
+background: url("@{images-route}/logo.png");
 ```
 
 If you want to import images on html files, just use the path **/images/**:
 
 ```html
 <img src="/images/logo.png" alt="Logo">
+```
+
+#Fonts
+
+If you want to import fonts into less files just have to use the variable fonts-route:
+
+```css
+@font-face { font-family:Helvetica; src:url('@{fonts-route}/HelveticaMedium.otf'); }
+```
+
+If you want to import fonts on html files, just use the path **/fonts/**:
+
+```html
+<style>
+@font-face { font-family:Helvetica; src:url('@{fonts-route}/HelveticaMedium.otf'); }
+</style>
 ```
