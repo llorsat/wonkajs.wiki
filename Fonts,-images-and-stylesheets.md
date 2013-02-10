@@ -27,13 +27,13 @@ If you want to import images on html files, just use the path **/images/**:
 If you want to import fonts into less files just have to use the variable fonts-route:
 
 ```css
-@font-face { font-family:Helvetica; src:url('/fonts/HelveticaMedium.otf'); }
+@font-face { font-family:Helvetica; src:url('@{fonts-route}/HelveticaMedium.otf'); }
 ```
 
 If you want to import fonts on html files, just use the path **/fonts/**:
 
 ```html
 <style>
-@font-face { font-family:Helvetica; src:url('@{fonts-route}/HelveticaMedium.otf'); }
+@font-face { font-family:Helvetica; src:url('/fonts/HelveticaMedium.otf'); }
 </style>
 ```
