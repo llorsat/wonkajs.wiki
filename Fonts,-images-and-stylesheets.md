@@ -55,3 +55,5 @@ And when you make deploy, the routes changes to:
 ```
 
 So, never use the relative path to images or fonts and remember that less files you write, must be on any folder into stylesheets folder.
+
+Finally just import your less files on ui.less and that's it.
