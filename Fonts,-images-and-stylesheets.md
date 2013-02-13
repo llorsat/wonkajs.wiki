@@ -43,8 +43,8 @@ If you want to import fonts on html files, just use the path **/fonts/**:
 It's very important that when you want to call fonts or images files into stylesheets files, you'll must allocate your less files on any folder into stylesheets, this is necessary because the file **settings.less** defines the images-route and fonts-route as follows:
 
 ```css
-@fonts-route: "../fonts";
-@images-route: "../images";
+@fonts-route: "../../fonts";
+@images-route: "../../images";
 ```
 
 And when you make deploy, the routes changes to:
