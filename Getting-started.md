@@ -78,7 +78,7 @@ http://localhost:9300/#books/science
 
 ##Important
 
-Consider when you work with applications, that the files for development loads on the next order:
+Consider when you work, that the files for development loads on the next order:
 
 First all the templates on each application declared on **package.json** file on section **settings.environment.applications**.
 
