@@ -16,3 +16,4 @@
 12. [Fonts, images and stylesheets](https://github.com/llorsat/wonkajs/wiki/Fonts, images and stylesheets)
 13. [Add javascript 3th party libraries](https://github.com/llorsat/wonkajs/wiki/3thpartyjs)
 14. [Production](https://github.com/llorsat/wonkajs/wiki/production)
+15. [Internals](https://github.com/llorsat/wonkajs/wiki/internals)
