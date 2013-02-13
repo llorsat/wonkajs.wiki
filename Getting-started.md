@@ -75,3 +75,23 @@ Or in their case:
 ```
 http://localhost:9300/#books/science
 ```
+
+##Important
+
+Consider when you work with applications, that the files for development loads on the next order:
+
+First all the templates on each application declared on **package.json** file on section **settings.environment.applications**.
+
+Later all the libraries defined on the **package.json** file on the section **settings.environment.libraries**.
+
+Later the applications, on the order declared on **package.json** file on the section **settings.environment.applications**.
+
+And the files on each application loads on the next order:
+
+1. init.js
+2. models.js
+3. collections.js
+4. views.js
+5. init.js
+
+Finally loads the main files defined on **package.json** file on the section **settings.environment.main_files**.
