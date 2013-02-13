@@ -1,4 +1,4 @@
-On wonka.js projects, there's a folder called stylesheets, this folder contains all the less files, images on **images** folder and fonts on **fonts** folder.
+On wonka.js projects, there are the folders **images**, **fonts** and **stylesheets**.
 
 # LESS files
 
@@ -55,5 +55,7 @@ And when you make deploy, the routes changes to:
 ```
 
 So, never use the relative path to images or fonts and remember that less files you write, must be on any folder into stylesheets folder.
+
+Never edit the **settings.less** file.
 
 Finally just import your less files on ui.less and that's it.
