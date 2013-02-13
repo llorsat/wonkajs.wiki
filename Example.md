@@ -134,7 +134,7 @@ Now we write the views.js file that manage the main template:
     },
     render: function() {
       var me = this;
-      me.$html(me.template());
+      me.$el.html(me.template());
       return me;
     },
     //When you press ENTER_KEY on #new-todo field this function add a new model on the todos collection
@@ -178,7 +178,7 @@ We need the view for each todo on the list:
     },
     render: function() {
       var me = this;
-      me.$html(me.template(me.model.toJSON())); //We fill the template with the todo model content
+      me.$el.html(me.template(me.model.toJSON())); //We fill the template with the todo model content
       return me; //Return this view to paint wherever the parent view wants.
     },
     //When you click on checkbox, we update the model and the todo li element
