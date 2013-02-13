@@ -62,4 +62,4 @@ And now you can reload your browser and you'll see that the title now says "Esto
 
 ## How implements on real world project
 
-If you want to implements a combobox or links to change the language of your project, you'll need to implements on any place the function **setLanguage** and inmediatly reload the page **location.href = "/"**.
+If you want to implements a combobox or links to change the language of your project, you'll need to implements on any place the function **setLanguage** and inmediatly reload the page **location.href = "/"** or render again the current view.
