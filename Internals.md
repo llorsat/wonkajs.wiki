@@ -16,16 +16,24 @@ When you open the url on the browser, we review the filename, and if it is the i
 
 Later each request we just read the file and return to the browser. Just we do this special thing with index.
 
+This script is on **scripts/server.js**
+
 ###i18n
 
 When you run the i18n script we search on all files **.html** and **.js** on the project, except the files that are into the folders defined on **settings.i18n.blacklist** section of **package.json** file and write them on the current file into languages folder. The file name is setted on the **settings.i18n.languages** section of **package.json** file.
 
+This script is on **scripts/i18n.js**
+
 ###app
 
 The app command read the app template on **templates/app**, set the app name where is necessary on the files and write into app folder created into the project folder. Also add the application path to the **package.json** on the section **settings.environment.applications**.
+
+This script is on **scripts/application.js**
 
 ###deploy
 
 Finally when you have finished your code, you can do deploy. This command compress the javascript and stylesheets files, copy the folders defined on **settings.deploy.folders** and put all this into the deploy folder created into project directory.
 
 Also join the templates, get the index.html content on the project directory and insert this content into the index template content on **templates/index.template** but this time with the compressed scripts and stylesheets, write this on **deploy/index.html** and that's all what the deploy command does.
+
+This script is on **scripts/deploy.js**
