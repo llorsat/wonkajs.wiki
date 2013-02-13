@@ -20,20 +20,11 @@ views.Main = Bb.View.extend({
     var me = this;
     var args = {};
     //Get the el as selector and fill with the generated template html
-    me.$html(me.template(args));
+    me.$el.html(me.template(args));
     return me;
   }
 });
 ```
-
-The function ```me.$html()``` is an equivalent of ```me.$el.html()```.
-
-Wonka.js has many other equivalent functions for common query functions on jquery that are used by backbone, the list of equivalents are:
-
-* .$html -> .$el.html
-* .$children -> .$el.children
-* .$parent -> .$el.parent
-* .$trigger -> .$el.trigger
 
 Other important things on views are the events, for example:
 
