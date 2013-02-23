@@ -9,14 +9,8 @@ views.Main = Bb.View.extend({
     On each views.js exista function getTemplate that receive as param the fileName as string.
   */
   templates: getTemplate('main'), 
-  initialize: function() {
-    //initialize your view and execute the render method
-    //By convention, always at start of any function you'll must define me variable as this
-    var me = this;
-    //Execute the method render
-    me.render();
-  },
   render: function() {
+    //By convention, always at start of any function you'll must define me variable as this
     var me = this;
     var args = {};
     //Get the el as selector and fill with the generated template html
@@ -38,9 +32,6 @@ views.Main = Bb.View.extend({
     'change #options': 'onChangeOptions',
     'dblclick #cancel-button': 'onCancel',
     'submit #search-form': 'onSearch'
-  },
-  initialize: function() {
-    ...
   },
   onApply: function(e) {
     //Your code to handle click here
