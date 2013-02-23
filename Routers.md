@@ -5,7 +5,7 @@ For example a common router:
 ```javascript
 (function(namespace) {
 
-  namespace.Router = Backbone.Router.extend({
+  var Router = Backbone.Router.extend({
     
     routes: {
       '': 'main',
@@ -18,7 +18,7 @@ For example a common router:
 
   });
 
-  new namespace.Router();
+  new Router();
 
 })(root);
 ```
@@ -32,7 +32,7 @@ Since wonka.js version 1.0.2 we've integrated a session manager and two extra ar
 * login_required
 * logout_required
 
-This two arguments on router are an array, if you want to restrict an url to be accessible just when the user is logged in, maybe you want to add it to login_required array, for example:
+This two arguments on router are arrays, if you want to restrict an url to be accessible just when the user is logged in, maybe you want to add it to login_required array, for example:
 
 ```
 (function(namespace) {
@@ -73,9 +73,9 @@ This two arguments on router are an array, if you want to restrict an url to be 
 })(root);
 ```
 
-You define that home and logout just can be accessibles if the user is logged in and login and register just when user is not logged in.
+You define that home and logout just can be accessible if the user is logged in and the urls login and register just when user is not logged in.
 
-Another thing that router does since wonka.js 1.0.2 is that when you try to access to login_required defined urls, router redirect to **home_route**, an package.json attribute on the settings hash. This attribute by default is '/#login'.
+Another thing that router does since wonka.js 1.0.2 is that when you try to access to login_required url defined, router redirect to **home_route** that is an package.json attribute on the settings hash. This attribute by default is '/#login'.
 
 When you try to access to any logout_required defined url, router redirect to **login_route**, another package.json attribute. This attribute by default is '/#home'.
 
@@ -83,6 +83,6 @@ To make this works, you need an authentication module to help you manage the use
 
 https://github.com/julianceballos/easy.auth.wonka
 
-Is an authentication module easy to integrate with wonka.js, try it.
+Is an authentication module easy to integrate with wonka.js, try it and have fun ;).
 
 For more information about routers, you can read the [backbone.js documentation](http://backbonejs.org).
