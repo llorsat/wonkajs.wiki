@@ -17,4 +17,4 @@
 13. [Add javascript 3th party libraries](https://github.com/llorsat/wonkajs/wiki/3thpartyjs)
 14. [Production](https://github.com/llorsat/wonkajs/wiki/production)
 15. [Internals](https://github.com/llorsat/wonkajs/wiki/internals)
-16. [Index.hbs](https://github.com/llorsat/wonkajs/wiki/indexhbs)
+16. [Index.hbs](https://github.com/llorsat/wonkajs/wiki/Index.hbs)
