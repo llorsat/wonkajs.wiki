@@ -13,6 +13,7 @@ main.js
 images
 icons
 languages
+fonts
 ```
 
 Upload this folder to any server path, and points your web server to this path and your application will works.
