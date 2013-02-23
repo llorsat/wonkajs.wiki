@@ -78,20 +78,6 @@ http://localhost:9300/#books/science
 
 ##Important
 
-Consider when you work, that the files for development loads on the next order:
+The Wonka.js server read all templates and javascript files and use the index.hbs to build the index.html for render on the browser. So if you try to run your wonka project for development on any server as apache or nginx, it won't works.
 
-First all the templates on each application declared on **package.json** file on section **settings.environment.applications**.
-
-Later all the libraries defined on the **package.json** file on the section **settings.environment.libraries**.
-
-Later the applications, on the order declared on **package.json** file on the section **settings.environment.applications**.
-
-And the files on each application loads on the next order:
-
-1. init.js
-2. models.js
-3. collections.js
-4. views.js
-5. init.js
-
-Finally loads the main files defined on **package.json** file on the section **settings.environment.main_files**.
+But if you generate the deploy, of course you can use apache, nginx or many other servers.
