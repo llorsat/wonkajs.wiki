@@ -14,7 +14,7 @@ This will create the next files on project directory:
   init.js
   models.js
   -templates/
-    main.html
+    main.hbs
   views.js
 ```
 
