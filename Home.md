@@ -1,6 +1,6 @@
 ## Welcome to wonka.js documentation
 
-> Frontend framework for backend developers
+> Wonka.js is a javascript client-side framework build to enhance the frontend programmers experience, favoring fun, productivity, teamwork and pretty code. Wonka.js works with convention over configuration and popular javascript libraries on the core.
 
 1. [Install and configure](https://github.com/llorsat/wonkajs/wiki/Install-and-configure)
 2. [Getting started](https://github.com/llorsat/wonkajs/wiki/Getting-started)
