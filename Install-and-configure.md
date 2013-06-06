@@ -1,13 +1,15 @@
 # Requirements
 
-Wonka.js is not a node.js framework, but you must have installed node.js and npm to install it by easy way:
+Wonka.js no es un framework que puede correr sobre alguna aplicación node.js, pero ha sido construido con node.js, por lo que para instalarlo de forma fácil requieres node.js y npm:
 
-[Follow the instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
+[Sigue estas instrucciones para instalar node.js y npm.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
-# Install
+# Instalar
 
-Install wonka.js as global node module, on your shell type the command:
+Instala wonka.js como un módulo de node global, en tu consola escribe lo siguiente:
 
 ```
 $ sudo npm install -g wonkajs
 ```
+
+Listo, ya has instalado wonka.js, disfrutalo!
