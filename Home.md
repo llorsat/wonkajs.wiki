@@ -1,5 +1,7 @@
 ## Welcome to wonka.js documentation
 
+> Wonka.js es un framework javascript client-side hecho para mejorar la experiencia de programar frontend, priorizando la diversión, productividad, trabajo en equipo y código limpio. Wonka.js trabaja con convención sobre configuración y tiene dentro bibliotecas javascript populares como Backbone, JQuery y Handlebars.
+
 > Wonka.js is a javascript client-side framework build to enhance the frontend programmers experience, favoring fun, productivity, teamwork and pretty code. Wonka.js works with convention over configuration and popular javascript libraries on the core.
 
 1. [Install and configure](https://github.com/llorsat/wonkajs/wiki/Install-and-configure)
