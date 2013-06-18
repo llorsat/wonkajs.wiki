@@ -1,6 +1,6 @@
-## Set language
+##Establecer un idioma
 
-Wonka.js has an internationalization engine, implement it is so easiest, all you have to do is add a language on the **package.json** file:
+Wonka.js tiene un motor de internacionalización, implementarlo es muy fácil, todo lo que tienes que hacer es agregar un isocode de idioma en el archivo package.json:
 
 ```
 ...
@@ -12,54 +12,55 @@ Wonka.js has an internationalization engine, implement it is so easiest, all you
 ...
 ```
 
-##Locale strings
+##Localizar cadenas
 
-After this, you can edit any template, for example **root/templates/main.html**, edit the next code:
+Despues de esto, tu puedes editar cualquier plantilla, por ejemplo **root/templates/main.hbs**, edita lo siguiente:
 
 ```
 <h1>I'm running!</h1>
 ```
 
-to:
+a esto:
 
 ```
 <h1>{{ __ "I'm running!" }}</h1>
 ```
 
-Also if you need to locale any string on any javascript file, you can do it with:
+Tambien si necesitas localizar alguna cadena en tu código javascript, puedes hacerlo:
 
 ```
 __('String to locale')
 ```
-Then you can generate the language files, typing:
+
+Finalmente genera el archivo de idioma, escribiendo en consola lo siguiente:
 
 ```
 $ wonkajs i18n
 ```
 
-This command will find string on html and javascript file to locale, then on folder **languages** you can find the json files with string, if you want to traslate from english to spanish, you'll must need edit the file **es.json**, for example:
+Este comando encontrará en los archivos html y javascript las cadenas para localizar y creará los archivos json correspondientes a cada idioma en la carpeta **languages**, por ejemplo en el archivo es.json:
 
 ```
 {
   "I'm running!": "Estoy corriendo!"
 }
 ```
-Now visit your project on:
+Ahora puedes visitar tu proyecto:
 
 ```
 http://localhost:9300
 ```
 
-## Testing
+## Prueba
 
-If you have installed firebug, you'll can type:
+Si tienes instalado firebug o desde la consola de chrome, escribe lo siguiente:
 
 ```
 setLanguage('es')
 ```
 
-And now you can reload your browser and you'll see that the title now says "Estoy corriendo!".
+Ahora recarga tu navegador y veras que en vez de "I'm running" ahora dice "Estoy corriendo".
 
-## How implements on real world project
+## Como implementarlo en el mundo real
 
-If you want to implements a combobox or links to change the language of your project, you'll need to implements on any place the function **setLanguage** and inmediatly reload the page **location.reload(true)** or render again the current view.
+Si quieres implementarlo, puedes poner un combobox o unos links para cambiar el idioma, necesitaras al final implementar en algun lado la función **setLanguage** e inmediatamente recarga la página **location.reload(true)** o haz render de la vista actual.
