@@ -1,12 +1,12 @@
-All wonka.js applications' contains a folder named **templates** that contains initially the file **main.hbs**.
+Todas las aplicaciones de un proyecto contienen una carpeta llamada **templates**, la cual inicialmente contiene el archivo **main.hbs**.
 
-**main.hbs** is an example, on the templates folder you must put all templates for this module. Is neccessary, because wonkajs read the folder named **templates** on each application declared on **package.json** to include their templates on the index.html, that's is built when wonka server is running.
+**main.hbs** es un ejemplo, en la carpeta templates tu debes colocar todas las plantillas para este módulo. Es necesario ya que al correr el servidor de desarrollo se leen todas las carpetas llamadas templates en cada aplicación declarada en el archivo **package.json** para incluir dichas plantillas en el archivo **index.hbs**.
 
-When you generate the deploy, wonka.js read the folder templates on each application registered and write all that templates on a new **index.html** for production on the folder **deploy**.
+Cuando generas el deploy del proyecto, se leen las carpetas templates en cada aplicación registrada y se escribe todas en un nuevo archivo **index.html** dentro de la carpeta para producción llamada **deploy**.
 
-Wonka.js templates use handlebars templates, if you want, read about handlebars [here](http://handlebarsjs.com/).
+Las plantillas que usa Wonka.js son handlebars, Si quieres saber más sobre handlebars lee [aquí](http://handlebarsjs.com/).
 
-This templates is an example of template that you can build on wonkajs:
+Esta plantilla es un ejemplo de lo que puedes construir con handlebars dentro de wonkajs:
 
 ```
 <script type="text/x-handlebars-template" id="root-main-template">
@@ -28,6 +28,6 @@ This templates is an example of template that you can build on wonkajs:
 </script>
 ```
 
-With our templates you can use handlebars helpers, partials and all the handlebars features.
+Con nuestras plantillas puedes utilizar handlebars helpers, partials y todas las características de handlebars.
 
-For more information read the [handlebars documentation](http://handlebarsjs.com).
+Para más información lee la [documentación de handlebars](http://handlebarsjs.com).
