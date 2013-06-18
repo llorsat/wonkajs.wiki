@@ -1,83 +1,83 @@
-# Getting started
+# Empezando
 
-## Create a project
+## Crear un proyecto
 
-First step is the new project creation:
+Para crear un nuevo proyecto con wonka, escribe algo como lo siguiente en tu terminal:
 
 ```
 $ wonkajs project demo
 ```
 
-This will create a project template that you can use as base for many kinds of web applications.
+Esto creará una plantilla para tu nuevo proyecto, la cual podrás utilizar para varíos tipos de aplicaciones.
 
-## Run server
+## Correr el servidor
 
-To run wonkajs server and verify that is working, just must run inside the project folder:
+Para correr el servidor de wonka y verificar que está funcionando, solo tienes que escribir en tu consola lo siguiente, recuerda antes colocarte dentro de la carpeta del nuevo proyecto:
 
 ```
 $ wonkajs server
 ```
 
-With this command we launch a server on port 9300 by default, but you can change it:
+Con este comando se lanzará el servidor por default en el puerto 9300, si deseas cambiarlo, con esto basta:
 
 ```
 $ wonkajs server 9700
 ```
 
-Visit your project on:
+Visita tu proyecto en la url:
 
 ```
 http://localhost:9300
 ```
 
-or in their case:
+o en su caso:
 
 ```
 http://localhost:9700
 ```
 
-## First application
+## Primer aplicación
 
-To create an app, is necessary be on the project folder and run the app command:
+Para crear una aplicación nueva, es necesario colocarte dentro de la carpeta del proyecto y escribir en tu consola:
 
 ```
 $ wonkajs app books
 ```
 
-When this command is runned, a router links the Main view on application with an url.
+Cuando este comando es ejecutado, una ruta automaticamente linkea una url en el proyecto con esta nueva aplicación.
 
-The nomenclature is similar to:
+La nomenclatura es como sigue:
 
 ```
 /#books -> books.views.Main
 ```
 
-When the app is more complex than one level you could create it, typing on your shell:
+Cuando requieres crear una subaplicación, con esto basta:
 
 ```
 $ wonkajs app books science
 ```
 
-And the router would be:
+Y la ruta quedaría como se muestra:
 
 ```
 /#books/science -> books.science.views.Main
 ```
 
-Finally you can visit your new application on:
+Finalmente puedes visitar tu aplicación:
 
 ```
 http://localhost:9300/#books
 ```
 
-Or in their case:
+O en su respectivo caso:
 
 ```
 http://localhost:9300/#books/science
 ```
 
-##Important
+##Importante
 
-The Wonka.js server read all templates and javascript files and use the index.hbs to build the index.html for render on the browser. So if you try to run your wonka project for development on any server as apache or nginx, it won't works.
+El servidor de Wonka.js lee todas las plantillas y archivos javascript, para incluirlos en el archivo index.hbs ubicado en la raíz del proyecto y posteriormente renderearlo como un index.html en el navegador. Así que si intentas correr wonka.js con algún servidor como nginx, apache o cualquier otro no funcionará.
 
-But if you generate the deploy, of course you can use apache, nginx or many other servers.
+Por otro lado, si generas el proyecto para deploy, con esto ya podrías usar cualquier servidor web que prefieras para devolver tu proyecto de wonka.js.
