@@ -1,45 +1,51 @@
-### **Important**
+### **Importante**
 
-Before than this explanation, we recommend you read the next topics:
+Antes de comenzar la explicación, te recomendamos leer los siguientes temas:
 
-* [Applications](https://github.com/llorsat/wonkajs/wiki/Application)
-* [Templates](https://github.com/llorsat/wonkajs/wiki/Templates)
-* [Views](https://github.com/llorsat/wonkajs/wiki/Views)
-* [Models](https://github.com/llorsat/wonkajs/wiki/Models)
-* [Collections](https://github.com/llorsat/wonkajs/wiki/Collections)
-* [Routers](https://github.com/llorsat/wonkajs/wiki/Routers)
+* [Aplicaciones](https://github.com/llorsat/wonkajs/wiki/Application)
+* [Plantillas](https://github.com/llorsat/wonkajs/wiki/Templates)
+* [Vistas](https://github.com/llorsat/wonkajs/wiki/Views)
+* [Modelos](https://github.com/llorsat/wonkajs/wiki/Models)
+* [Colecciones](https://github.com/llorsat/wonkajs/wiki/Collections)
+* [Rutas](https://github.com/llorsat/wonkajs/wiki/Routers)
 
-Where we explain more deeply each concept.
+Donde explicamos más profundamente cada concepto.
 
 ===
 
-Ok, now let's inspect the way to create an little todo project.
+Ok, vamos a inspeccionar la forma de crear un sencillo todo list.
 
-The first thing is create a project:
+Lo primero es crear un proyecto:
 
 ```sh
-$ wonkajs project todoapp
+$ wonkajs p todoapp
 ```
 
-Now go into the new project folder:
+Vamos al directorio de nuestro proyecto:
 
 ```sh
 $ cd todoapp
 ```
 
-Then we have to create an application:
+Ahora debemos crear la aplicación:
 
 ```sh
-$ wonkajs app todos
+$ wonkajs a todos
 ```
 
-Now you can visit the todo app on:
+Corremos el servidor:
+
+```sh
+$ wonkajs s
+```
+
+Ahora podríamos visitar nuestra aplicación:
 
 ```
 http://localhost:9300/#todos
 ```
 
-The first thing to build our todo app is prepare the template, on your new application you have a file called **main.html**, this is the template file that use the main view to display content, so let's edit it, until it seems like:
+Lo primero para construir esta todo list es preparar la plantilla, en tu aplicación hay un archivo main.hbs dentro de la carpeta templates, esto es una plantilla que usa la vista principal para desplegar contenido, vamos a editarla hasta que se vea como esto:
 
 ```html
 <script type="text/x-handlebars-template" id="todos-main-template">
@@ -58,9 +64,9 @@ The first thing to build our todo app is prepare the template, on your new appli
 </script>
 ```
 
-At this moment we have the template to display an input text field and the **ul** container where we will append the todos one by one.
+Hasta este momento hemos preparado la plantilla para mostrar un input text field y una lista **ul** donde pondremos los todos uno por uno.
 
-Now, let's create another file into templates folder called **todo.html**, this will be used as template for the tasks that we'll display on the todo list container.
+Ahora crearemos otra plantilla llamada todo.hbs,  esta será utilizada para cada tarea que desplegaremos en la lista de todos.
 
 ```html
 <script type="text/x-handlebars-template" id="todos-todo-template">
@@ -69,9 +75,9 @@ Now, let's create another file into templates folder called **todo.html**, this 
 </script>
 ```
 
-To manage the tasks we need a collection that allow us to add new task. For the collection structure we need a model, so let's edit our **collections.js** and **models.js**.
+Para administrar las tareas necesitamos una coleccion que nos permite agregar una nueva tarea. Para la coleccion necesitamos un modelo, así que editaremos los archivos **collections.js** y **models.js**.
 
-The collections.js file content:
+collections.js:
 
 ```javascript
 (function(namespace) {
@@ -86,7 +92,7 @@ The collections.js file content:
 })(todos);
 ```
 
-The models.js file content:
+models.js:
 
 ```javascript
 (function(namespace) {
@@ -102,9 +108,9 @@ The models.js file content:
 })(todos);
 ```
 
-Our model has an attribute defaults that define default values for our model when is created, completed is a flag that starts on false, because the tasks wouldn't be completed when are created, don't you think?.
+Nuestro modelo tiene un atributo defaults, que define los valores con los que iniciará este modelo al ser creado, completed es una bandera que comienza como falso, ya que las tareas no pueden iniciar como completadas al ser creadas, no crees?.
 
-Now we write the views.js file that manage the main template:
+Ahroa editaremos views.js, para administrar nuestra plantilla main.hbs y la colección de tareas:
 
 ```javascript
 (function(namespace) {
@@ -112,22 +118,22 @@ Now we write the views.js file that manage the main template:
   var views = namespace.views;
   var collections = namespace.collections;
 
-  var ENTER_KEY = 13; // We declare the enter key value as variable
+  var ENTER_KEY = 13; // Declaramos el valor numérico de la tecla enter
 
-  var getTemplate = function(name) { //This method is used to get Templates
+  var getTemplate = function(name) { //Este método es usado para obtener las plantillas del módulo
     return hbs.compile($('#todos-' + name + '-template').html());
   }
 
   views.Main = Bb.View.extend({
     template: getTemplate('main'),
-    //We set the event keypress for our input field
+    //Definimos un evento para cuando se presiona una tecla en el campo #new-todo
     events: {
       'keypress #new-todo': 'onAddTodo'
     },
     initialize: function() {
       var me = this;
       me.collection = new collections.Todos();
-      //We set a listener to catch the add trigger on the collection to the method onRenderTodo that exists on our view.
+      //Establecemos un listener para ligar el evento add en la coleccion al método onRenderTodo en nuestra vista.
       me.listenTo(me.collection, 'add', me.onRenderTodo);
       me.counter = 0;
       me.render();
@@ -137,7 +143,7 @@ Now we write the views.js file that manage the main template:
       me.$el.html(me.template());
       return me;
     },
-    //When you press ENTER_KEY on #new-todo field this function add a new model on the todos collection
+    //Cuando presionas ENTER_KEY en #new-todo esta funciona agrega un módelo en la coleccion de todos
     onAddTodo: function(e) {
       var me = this;
       var target = me.$(e.currentTarget);
@@ -151,10 +157,10 @@ Now we write the views.js file that manage the main template:
         target.val('');
       }
     },
-    //With this method when you add any model to the collection we paint the new task on #todo-list selector
+    //Con este método, cuando agregas algún módelo a la colección, se pinta una nueva tarea en el selector #todo-list
     onRenderTodo: function(todo) {
       var me = this;
-      //Here we call the view Todo, that we will define on future and execute render to append on #todo-list selector.
+      //Aquí llamamos la vista Todo, que se definirá en el futuro y que ejecutará la función render, para devolver una plantilla para agregar a #todo-list.
       var todoView = new views.Todo({model: todo});
       me.$('#todo-list').append(todoView.render().$el);
     }
@@ -163,29 +169,29 @@ Now we write the views.js file that manage the main template:
 })(todos);
 ```
 
-We need the view for each todo on the list:
+Necesitamos la vista para cada todo en #todo-list:
 
 ```javascript
 (function(namespace) {
   
   ...
-  //We set a new Todo view on views object
+  //Establecemos una nueva vista
   views.Todo = Bb.View.extend({
-    tagName: 'li', //We define that our todo will be a li tag
-    template: getTemplate('todo'), //We get the todo template that we defined on todo.html file
+    tagName: 'li', //Definimos que nuestra vista será una etiqueta li
+    template: getTemplate('todo'), //Obtenemos la plantilla definida en el archivo todo.hbs
     events: {
-      'click .toggle': 'onToggle' //Set the event click on element .toggle on this view
+      'click .toggle': 'onToggle' //Definimos el evento click en el elemento .toggle para esta vista
     },
     render: function() {
       var me = this;
-      me.$el.html(me.template(me.model.toJSON())); //We fill the template with the todo model content
-      return me; //Return this view to paint wherever the parent view wants.
+      me.$el.html(me.template(me.model.toJSON())); //Llenamos la plantilla con el módelo correspondiente
+      return me; //Devolvemos esta vista para pintar donde se requiera.
     },
-    //When you click on checkbox, we update the model and the todo li element
+    //Cuando haces click en el checkbox, se debe actualizar el estado del modelo, tanto en el modelo dentro de la coleccion, como en la interfaz.
     onToggle: function(e) {
       var me = this;
       var target = me.$(e.currentTarget);
-      me.model.set('completed', target.prop('checked')); //updating attribute completed on todo model
+      me.model.set('completed', target.prop('checked')); //actualizando el atríbuto completed en el módelo
       if (target.prop('checked')) {
         me.$('.task').css('text-decoration', 'line-through');
       } else {
@@ -197,7 +203,7 @@ We need the view for each todo on the list:
 })(todos);
 ```
 
-Finally visit you application:
+Finalmente visita el nuevo proyecto, para visualizar los cambios:
 
 ```
 http://localhost:9300/#todos
