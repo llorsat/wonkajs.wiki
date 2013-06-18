@@ -1,23 +1,23 @@
-One component on wonka.js applications are models, that are used to allocate data. Considere it as the smallest information unit.
+Un componente en las aplicaciones son los models, que son usados para almacenar información. Se consideran la unidad más pequeña de información.
 
-With the models you can allocate one set of information or build a collection, that is an array of models. The model is used to define the structure of the information on any collection.
+Con los modelos puedes almacenar un conjunto de información o construir una colección, que es un arreglo de modelos.
 
-The way to define a model:
+La forma de definir un módelo:
 
 ```javascript
 models.Person = Bb.Model.extend({
-  //Default values for model instanced with empty arguments
+  //Valores por defecto cuando el módelo es instanciado con parametros vacios
   defaults: {
     first_name: 'Juan',
     last_name: 'Purata',
     age: 10
   },
   initialize: function() {
-    //initialize your model if you want to set many attributes with other models or collections
-    var me = this; //convention of start the function assigning me with this
+    //Inicialización del módelo, si quieres establecer algunos atributos con otros modelos, colecciones o funciones internas.
+    var me = this; //convención de asignar this en la variable me al inicio de cualquier función.
     me.full_name();
   },
-  /*function to join first_name with last_name*/
+  /*función para unir first_name con last_name y establecer el nuevo atributo*/
   full_name: function() {
     var me = this;
     me.set('full_name', me.get('first_name') + ' ' + me.get('last_name'));
@@ -25,43 +25,43 @@ models.Person = Bb.Model.extend({
 });
 ```
 
-To implement it, you can generate an instance of this model, for example:
+Para implementarlo, puedes generar una instancia del modelo, por ejemplo:
 
 ```javascript
 var model = new models.Person();
 ```
 
-If you want to connect your model or collection to remote server api, all you have to do is set on your package.json the attribute **api** to your url, for example:
+Si quieres conectar tu modelo o coleccion a un api remota, todo lo que tienes que hacer es definir en el archivo package.json el atributo api, apuntando a la url base de tu api, por ejemplo:
 
 ```
 {
 ...
   "settings": {
     ...
-    "api": "http://200.13.11.20/api/v1/",
+    "api": "http://200.11.12.13/api/v1/",
     ...
 ...
 }
 ```
 
-And on you model or collection, on the attribute function, just write a function that returns the url:
+Y en tu modelo o coleccion, defines el atributo url como una función:
 
 ```
 models.Model = Bb.Model.extend({
   url: function() {
-    return uri('book'); //this will return: http://200.13.11.20/api/v1/book
+    return uri('book'); //Esto devolverá: http://200.11.12.13/api/v1/book
   }
 });
 ```
 
-Or you could try:
+O puedes intentar:
 
 ```
 models.Model = Bb.Model.extend({
   url: function() {
-    return uri('book', 'science'); //this will return: http://200.13.11.20/api/v1/book/science
+    return uri('book', 'science'); //Esto devolverá: http://200.11.12.13/api/v1/book/science
   }
 });
 ```
 
-For more information about models, you can read the [backbone.js documentation](http://backbonejs.org).
+Para más información sobre modelos, puedes leer la [documentación de backbone.js](http://backbonejs.org).
