@@ -1,12 +1,18 @@
-## App files
+## Archivos de aplicación
 
-You can start an app with the command:
+Puedes iniciar una aplicación con el comando:
 
 ```
 $ wonkajs app books
 ```
 
-This will create the next files on project directory:
+O con su shortcut:
+
+```sh
+$ wonkajs a books
+```
+
+Esto creará los siguientes archivos dentro del directorio del proyecto:
 
 ```
 - books/
@@ -18,12 +24,11 @@ This will create the next files on project directory:
   views.js
 ```
 
-When you create an application, each files does:
+Cuando creas una aplicación, cada archivo realiza una función particular:
 
-* init: Define the namespace for the application. This allows to modularize the project.
-* router: Routes urls to views on any application.
-* models: Here is where you can define your models, those can be connected to any api or not.
-* collections: Here you can define your collections, this is like an array of models, those can be connected to any api or not, just like models.
-* views: Here there are the views, this views connect the models or collections with the templates.
-* templates: Here are your html templates, that will be used for views, to fill with models or collections data.
-
+* init: Define el namespace para la aplicación. Esto permite modularizar un proyecto.
+* router: Enruta urls a las vistas.
+* models: Aquí es donde puedes definir tus modelos, que pueden estar conectados a un api o no.
+* collections: Aquí puedes definir colecciones, que son un array de modelos, que pueden estar conectados a un api o no.
+* views: Aquí están las vistas, estas vistas conectan con los modelos, colecciones y con las plantillas.
+* templates: Este directorio contiene todas las plantillas de handlebars que se llenarán con los modelos y/o colecciones.
