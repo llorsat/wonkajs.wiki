@@ -1,28 +1,26 @@
-One component of wonka.js applications are views that are used for manage the models and/or collections for paint data into the templates. If you want a reference, is like a controller on MVC paradigm.
+Un componente de wonka.js son las vistas que son usadas para manejar los modelos y/o colecciones para pintar dentro de plantillas. Si quieres una referencia, es como un controlador en MVC.
 
-For example a common root view on whatever application, needs the method initialize, render and other attributes.
+Por ejemplo, una vista comúnmente tiene el método initialize, render y otro atributos:
 
 ```javascript
 views.Main = Bb.View.extend({
-  /*The name of the template, by convention:
+  /*El nombre de la plantilla, por convención:
       {{ applicationName }}-{{ fileName }}-template
-    On each views.js exista function getTemplate that receive as param the fileName as string.
+    En cada views.js existe una función getTemplate que recibe como parametro el nombre del fileName como string.
   */
   templates: getTemplate('main'), 
   render: function() {
-    //By convention, always at start of any function you'll must define me variable as this
+    //Por convención, siempre al inicio de cualquier función debes definir la variable me como this, para prevenir accidentes.
     var me = this;
     var args = {};
-    //Get the el as selector and fill with the generated template html
+    //Obten el contenedor **el** como selector y llena la plantilla con datos
     me.$el.html(me.template(args));
     return me;
   }
 });
 ```
 
-Other important things on views are the events, for example:
-
-You can define many events on the backbone view object.
+Otra cosa importante en las vistas son los eventos.
 
 ```
 views.Main = Bb.View.extend({
@@ -34,18 +32,18 @@ views.Main = Bb.View.extend({
     'submit #search-form': 'onSearch'
   },
   onApply: function(e) {
-    //Your code to handle click here
+    //Tu código para responder al clic en el boton #apply-button
   },
   onChangeOptions: function(e) {
-    //Your code to handle change here
+    //Tu código para responder al change en #options
   },
   onCancel: function(e) {
-    //Your code to handle double click here
+    //Tu código para responder al doble click en el boton #cancel-button
   },
   onSearch: function(e) {
-    //Your code to handle submit here
+    //Tu código para responder al submit en el formulario #search-form
   }
 });
 ```
 
-For more information about views, you can read the [backbone.js documentation](http://backbonejs.org).
+Para más información sobre las vistas, puedes leer la [documentación de backbone.js](http://backbonejs.org).
