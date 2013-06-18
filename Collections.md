@@ -1,6 +1,6 @@
-Another component necessary is the collections, think about collections as a models array.
+Otro componente necesario son las colecciones, piensa en las colecciones como un arreglo de modelos.
 
-For example, you could define a collection:
+Por ejemplo, podrías definir una coleccion como sigue:
 
 ```javascript
 collections.People = Bb.Collection.extend({
@@ -8,15 +8,15 @@ collections.People = Bb.Collection.extend({
 });
 ```
 
-The basic use is just set a model for the collection, it means that you're defining the kind of structures that our collections will store.
+El uso básico es solo establecer un módelo para la colección, esto quiere decir que estas definiendo el tipo de estructura que almacenará nuestra colección.
 
-To instance this collection:
+Para instancear esta colección:
 
 ```
 var people = new collections.People();
 ```
 
-To add an object or a set of objects, you can do:
+Para agregar un objeto o un conjunto de objetos, puedes hacer:
 
 ```
 people.add([{
@@ -28,10 +28,10 @@ people.add([{
 }]);
 ```
 
-To get all collection:
+Para obtener toda la colección:
 
 ```
 console.log(people.toJSON());
 ```
 
-For more information about collections, you can read the [backbone.js documentation](http://backbonejs.org).
+Para más información acerca de las colecciones, puedes leer la [documentación de backbone.js](http://backbonejs.org).
