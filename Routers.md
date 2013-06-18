@@ -1,6 +1,6 @@
-One component of wonka.js applications are routers that are used for manage the urls on an application.
+Un componente de las aplicaciones son los ruteadores que son usados para administrar las urls en la aplicación.
 
-For example a common router:
+Por ejemplo un ruteador común:
 
 ```javascript
 (function(namespace) {
@@ -23,16 +23,16 @@ For example a common router:
 })(root);
 ```
 
-With this route, on browser you can visit: ```http://localhost:9300/#``` or ```http://localhost:9300```.
+Con esta ruta, en tu navegador puedes visitar: ```http://localhost:9300/#``` or ```http://localhost:9300```.
 
-This route run and display the main view on the **#container** selector.
+Esta ruta corre y despliega la vista main en el selector **#container**.
 
-Since wonka.js version 1.0.2 we've integrated a session manager and two extra arguments for the router, these are:
+Desde la versión 1.0.2 hemos integrado un administrador de sesión y dos argumentos extra para el router, que son:
 
 * login_required
 * logout_required
 
-This two arguments on router are arrays, if you want to restrict an url to be accessible just when the user is logged in, maybe you want to add it to login_required array, for example:
+Estos dos argumentos en el ruteador son arreglos, si quieres restringir una url para ser accesible solo cuando el usuario es logueado, debes agregarla al arreglo login_required, por ejemplo:
 
 ```
 (function(namespace) {
@@ -51,19 +51,19 @@ This two arguments on router are arrays, if you want to restrict an url to be ac
     logout_required: ['login', 'register'],
 
     home: function() {
-      //TODO: whatever home must do
+      //TODO: lo que sea que home haga
     },
 
     login: function() {
-      //TODO: whatever login must do
+      //TODO: lo que sea que login haga
     },
 
     register: function() {
-      //TODO: whatever register must do
+      //TODO: lo que sea que el registro haga
     },
 
     logout: function() {
-      //TODO: whatever logout must do
+      //TODO: lo que sea que logout haga
     },
 
   });
@@ -73,16 +73,16 @@ This two arguments on router are arrays, if you want to restrict an url to be ac
 })(root);
 ```
 
-You define that home and logout just can be accessible if the user is logged in and the urls login and register just when user is not logged in.
+En este código tu defines que home y logout solo sean accesibles si el usuario está logueado y las urls login y register solo cuando el usuario no esté logueado.
 
-Another thing that router does since wonka.js 1.0.2 is that when you try to access to login_required url defined, router redirect to **home_route** that is an package.json attribute on the settings hash. This attribute by default is '/#login'.
+Otra cosa añadida a los ruteadores es la redirección a home o a login, es decir cuando deseas acceder a urls en el arreglo de login_required y ya estas logueado, el ruteador redirecciona a **home_route** que es una variable definida en package.json. Esta variable por default es '/#home'.
 
-When you try to access to any logout_required defined url, router redirect to **login_route**, another package.json attribute. This attribute by default is '/#home'.
+Cuando intentas acceder a alguna url en logout_required y no estas logueado, el ruteador redirecciona a **login_route** que es otra variable en package.json. Esta variable por default es '/#login'.
 
-To make this works, you need an authentication module to help you manage the user session, we recommend this:
+Para hacer funcionar esto, necesitas un módulo de autenticación para ayudarte a administrar la sesión de usuario, te recomendamos este:
 
 https://github.com/julianceballos/easy.auth.wonka
 
-Is an authentication module easy to integrate with wonka.js, try it and have fun ;).
+Es un módulo fácil de integrar a tu proyecto, pruebalo y esperamos te diviertas ;).
 
-For more information about routers, you can read the [backbone.js documentation](http://backbonejs.org).
+Para más información sobre los ruteadores, puedes leer la [documentación de backbone.js](http://backbonejs.org).
