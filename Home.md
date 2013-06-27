@@ -1,11 +1,3 @@
-#Titulo
-##Subtitulo
-###Subtitulo
-####Subtitulo
-#####Subtitulo
-Texto
-
-
 ## Bienvenido a la documentación de wonka.js
 
 
