@@ -1,8 +1,8 @@
 # Requirements
 
-Wonka.js no es un framework que puede correr sobre alguna aplicación node.js, pero ha sido construido con node.js, por lo que para instalarlo de forma fácil requieres node.js y npm:
+Wonka.js no es un framework node.js, pero ha sido construido con ayuda de node.js para que sea usado en línea de comandos, por lo que para instalarlo requieres node.js y npm:
 
-[Sigue estas instrucciones para instalar node.js y npm.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
+[Sigue estas instrucciones para instalar node.js y npm en tu sistema operativo.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
 # Instalar
 
