@@ -212,6 +212,10 @@ Una vez definida nuestra vista, hay que escribir nuestra plantilla, para ello, v
 
 Con esto ya tenemos todo para que funcione nuestra nueva ruta y pinte en el contenedor principal el contenido de nuestra plantilla. Ahora solo corre el servidor y carga http://localhost:9300/#libros/ciencia
 
+#### models.js
+
+#### collections.js
+
 ### Internacionalización (i18n)
 
 Para que tu proyecto funcione con internacionalización, solo basta con editar el archivo package.json y en la sección de settings.i18n.languages añadir los códigos de idioma que desees soportar, por ejemplo:
@@ -295,11 +299,66 @@ Si quieres añadir una biblioteca desde algún CDN:
 * Antes del cierre de la etiqueta body(</body>), agregar tu código para llamar la biblioteca, P.E. <script src="http://maps.googleapis.com/maps/api/js?sensor=true" type="text/javascript"></script>
 * Guarda cambios y listo!
 
-#### 
+#### Llamar componentes entre aplicaciones
 
-5. Namespaces
-8. Modelos
-9. Colecciones
+Vamos a suponer que quieres llamar a dos vistas con el nombre "Resultado", pero una va a servir para mostrar una lista de resultados para usuarios y otra para libros, siendo así, comunmente tendríamos que escribir lo siguiente:
 
-14. Production
-15. Internals
+```js
+window.ResultadoUsuarios = Bb.View.extend({...});
+window.ResultadoLibros = Bb.View.extend({...});
+```
+
+Pero como wonka da la premisa de modularizar, podemos simplemente crear dos aplicaciones:
+
+```sh
+$ wonkajs project usuarios
+$ wonkajs project libros
+```
+
+Y en cada **views.js** de estas dos aplicaciones, definir la vista llamada "Resultado", sin necesidad de componer un nombre.
+
+```js
+...
+  views.Resultado = Bb.View.extend({...});
+...
+```
+
+Y si tenemos una tercera aplicación y queremos llamar a la vista Resultado de cada aplicación, podríamos hacer lo siguiente:
+
+```js
+new libros.views.Resultado();
+new usuarios.views.Resultado();
+```
+
+Y si quieres invocar la vista "Resultado" dentro de cada **views.js** puedes llamarlas simplemente haciendo:
+
+```js
+new views.Resultado();
+```
+
+Esta capacidad está disponible gracias a la declaración de namespaces junto a cada aplicación que se crea en el proyecto, la declaración del namespace de tu proyecto se encuentra en el archivo **init.js**, por lo que es importante que no borres este archivo, o el contenido en él.
+
+#### Mandar a producción
+
+Para que tu proyecto se vaya a producción, te proveemos de un comando muy útil:
+
+```sh
+$ wonkajs deploy
+```
+
+Que genera una carpeta deploy con todo tu código comprimido y tus carpetas de fuentes, imagenes, idiomas, iconos.
+
+```
+deploy:
+  fonts/
+  images/
+  icons/
+  languages/
+  index.html
+  main.css
+  main.js
+  package.json
+  manifest.webapp
+```
+
+Esta carpeta puedes subirla en cualquier servidor de contenido estático y ya está, tienes tu aplicación corriendo. Felicidades!
