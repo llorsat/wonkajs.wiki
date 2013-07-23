@@ -8,9 +8,9 @@
 * [Bibliotecas de terceros](http://github.com/llorsat/wonkajs/wiki/Bibliotecas-de-terceros)
 * [Producción](http://github.com/llorsat/wonkajs/wiki/Producción)
 
-### Aún más
+#### Aún más
 
-Para conocer aún más de wonka, te dejamos estas ligas:
+Para conocer aún más de wonka y las bibliotecas que contiene, te dejamos estas ligas:
 
 * [Backbone](http://backbonejs.org)
 * [Underscore](http://underscorejs.org)
