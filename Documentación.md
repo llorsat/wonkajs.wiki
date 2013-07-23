@@ -1,4 +1,28 @@
-> Wonka.js es un framework javascript client-side hecho para mejorar la experiencia de programar webapps, priorizando la diversión, productividad, trabajo en equipo y código limpio. Wonka.js trabaja con convención sobre configuración y tiene dentro bibliotecas javascript populares como Backbone, JQuery, Handlebars y Bootstrap.
+> Wonka.js is a javascript client-side framework, built to enhance the experience to develop webapps, prioring fun, productivity, team work and clean code. Wonka.js works with convention over configuration and has inside many popular libraries like Backbone, jQuery, Handlebars and Bootstrap.
+
+> Wonka.js allow you write webapps modularized while developing and compress for production.
+
+### Install
+
+Wonka.js is not a node.js framework, but has been built white node.js help to be used into command line, so you need to install node and npm.
+
+[Follow these instructions to install node an npm on your OS.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
+
+Now that node and npm has been installed, just need to install wonka.js, write on your shell:
+
+```sh
+$ sudo npm install -g wonkajs
+```
+
+Verify that wonka has been installed successfully, run:
+
+```sh
+$ wonkajs --version
+```
+
+This command will return 1.2.0 that's our last release.
+
+> Wonka.js es un framework javascript client-side hecho para mejorar la experiencia de programar webapps, priorizando la diversión, productividad, trabajo en equipo y código limpio. Wonka.js trabaja con convención sobre configuración y tiene dentro bibliotecas javascript populares como Backbone, jQuery, Handlebars y Bootstrap.
 
 > Wonka.js te permite escribir webapps de forma modularizada durante el desarrollo y para producción comprimir todo tu proyecto.
 
@@ -10,26 +34,73 @@ Wonka.js no es un framework node.js, pero ha sido construido con ayuda de node.j
 
 Ahora que ya tienes node.js, falta instalar wonka.js, en tu consola escribe lo siguiente:
 
-```
+```sh
 $ sudo npm install -g wonkajs
 ```
 
-Listo, ya has instalado wonka.js, disfrutalo!
+Al finalizar la instalación, verifica que wonka haya sido instalado correctamente, escribiendo:
+
+```sh
+$ wonkajs --version
+```
+
+Debe devolverte la versión 1.2.1 que es la más actual.
+
+### Crear un proyecto
+
+Como primer paso vamos a crear un proyecto que pueda ayudarte a entender como funciona wonka, escribe en tu consola:
+
+```sh
+$ wonkajs project demo
+```
+
+Con esto se creará una carpeta llamada demo en tu directorio actual, con la siguiente estructura de archivos:
+
+```
+demo:
+  core/
+  icons/
+  main/
+  stylesheets/
+  fonts/
+  images/
+  libraries/
+  root/
+  manifest.webapp
+  package.json
+  index.hbs
+```
+
+Para correr el proyecto, solo basta con ejecutar el comando:
+
+```sh
+$ wonkajs server
+```
+
+Una vez hecho esto, puedes ver tu proyecto en la url:
+
+http://localhost:9300
+
+Si por alguna razón tu puerto 9300 está ocupado, puedes correr el comando:
+
+```sh
+$ wonkajs server 9700
+```
+
+En ese caso, puedes ver tu proyecto en la url:
+
+http://localhost:9700
 
 
-
-1. [Instalar y configurar](https://github.com/llorsat/wonkajs/wiki/Install-and-configure)
-2. [Desde el comienzo](https://github.com/llorsat/wonkajs/wiki/Getting-started)
-3. [Ejemplo de una aplicación](https://github.com/llorsat/wonkajs/wiki/example)
-4. [Applicaciones](https://github.com/llorsat/wonkajs/wiki/Application)
-5. [Namespaces](https://github.com/llorsat/wonkajs/wiki/Namespaces)
-6. [Plantillas](https://github.com/llorsat/wonkajs/wiki/Templates)
-7. [Vistas](https://github.com/llorsat/wonkajs/wiki/Views)
-8. [Modelos](https://github.com/llorsat/wonkajs/wiki/Models)
-9. [Colecciones](https://github.com/llorsat/wonkajs/wiki/Collections)
-10. [Ruteadores](https://github.com/llorsat/wonkajs/wiki/Routers)
-11. [Internationalización](https://github.com/llorsat/wonkajs/wiki/Internationalization)
-12. [Fuentes, imagenes and hojas de estilo](https://github.com/llorsat/wonkajs/wiki/Fonts, images and stylesheets)
-13. [Add javascript 3th party libraries](https://github.com/llorsat/wonkajs/wiki/3thpartyjs)
-14. [Production](https://github.com/llorsat/wonkajs/wiki/production)
-15. [Internals](https://github.com/llorsat/wonkajs/wiki/internals)
+4. Applicaciones
+5. Namespaces
+6. Plantillas
+7. Vistas
+8. Modelos
+9. Colecciones
+10. Ruteadores
+11. Internationalización
+12. Fuentes, imagenes and hojas de estilo
+13. Add javascript 3th party libraries
+14. Production
+15. Internals
