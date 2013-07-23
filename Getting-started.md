@@ -10,6 +10,27 @@ $ wonkajs project demo
 
 Esto creará una plantilla para tu nuevo proyecto, la cual podrás utilizar para varíos tipos de aplicaciones.
 
+```
+404.html
+crossdomain.xml
+icons
+libraries
+package.json
+stylesheets
+500.html
+fonts
+images
+main
+robots.txt
+core
+humans.txt
+index.hbs
+manifest.webapp
+root
+```
+
+Este nuevo proyecto por default está versionado con git, por lo que solo bastaría con añadir tu repositorio remoto y subir tu proyecto a cualquier repositorio que soporte git.
+
 ## Correr el servidor
 
 Para correr el servidor de wonka y verificar que está funcionando, solo tienes que escribir en tu consola lo siguiente, recuerda antes colocarte dentro de la carpeta del nuevo proyecto:
@@ -44,7 +65,7 @@ Para crear una aplicación nueva, es necesario colocarte dentro de la carpeta de
 $ wonkajs app books
 ```
 
-Cuando este comando es ejecutado, una ruta automaticamente linkea una url en el proyecto con esta nueva aplicación.
+Cuando este comando es ejecutado, se crea un directorio, que contiene la [estructura de una aplicación|https://github.com/llorsat/wonkajs/wiki/Application], el router genera una ruta automaticamente que linkea una url en el proyecto con esta nueva aplicación.
 
 La nomenclatura es como sigue:
 
