@@ -212,9 +212,136 @@ Una vez definida nuestra vista, hay que escribir nuestra plantilla, para ello, v
 
 Con esto ya tenemos todo para que funcione nuestra nueva ruta y pinte en el contenedor principal el contenido de nuestra plantilla. Ahora solo corre el servidor y carga http://localhost:9300/#libros/ciencia
 
+#### collections.js
+Ahora vamos a añadir a la pantalla que se muestra cuando carga la url http://localhost:9300/#libros, la capacidad de añadir un libro a una lista de libros y que en cuanto la agreguemos, se muestre en la lista de resultados.
+
+Para esto, vamos a declarar primero nuestra colección en el archivo **libros/collections.js**:
+
+```js
+(function(namespace) {
+
+  var models = namespace.models;
+  var collections = namespace.collections;
+
+  //TODO: Add collections below
+  collections.Libros = Bb.Collection.extend({
+    model: models.Libro
+  });
+
+})(mod);
+```
+
 #### models.js
 
-#### collections.js
+Vamos a definir nuestro modelo que será el tipo de estructura que contendra nuestra colección.
+
+```js
+(function(namespace) {
+
+  var models = namespace.models;
+
+  //TODO: Add models below
+  models.Libro = Bb.Model.extend({});
+
+})(mod);
+```
+
+Ahora vamos a modificar la vista principal "Main" en el archivo **libros/views.js**:
+
+```js
+(function(namespace) {
+
+  var views = namespace.views;
+  var collections = namespace.collections;
+  var models = namespace.models;
+
+  //Definamos la constante para la tecla ENTER
+  var ENTER = 13;
+
+  var getTemplate = function(name) {
+    return hbs.compile($('#mod-' + name + '-template').html());
+  }
+
+  views.Main = Bb.View.extend({
+    template: getTemplate('main'),
+    //Definimos el evento para cuando se presione cualquier tecla
+    events: {
+      'keypress #libro': 'onAddBook',
+    },
+    initialize: function() {
+      var me = this;
+      me.collection = new collections.Libros();
+      me.render();
+    },
+    render: function() {
+      var me = this;
+      me.$el.html(me.template());
+      App.loadingBar.set(100);
+      App.loadingBar.changed(App.loadingBar.hide);
+      return me;
+    },
+    //Definición del método a ejecutar cuando se presione la tecla ENTER
+    onAddBook: function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var me = this;
+      var target = me.$(e.currentTarget)
+      if (target.val() != '' && e.keyCode == ENTER) {
+        //Agregamos un nuevo objeto a la colección
+        me.collection.add({name: target.val()});
+        //Limpiamos el campo de texto
+        target.val('');
+        //Generamos la vista de resultado, le pasamos donde va a pintar su contenido y la lista de libros
+        new views.Resultado({
+          el: me.$('#resultado'),
+          collection: me.collection
+        });
+      }
+    }
+  });
+
+  views.Resultado = Bb.View.extend({
+    template: getTemplate('resultado'),
+    initialize: function() {
+      var me = this;
+      me.render();
+    },
+    render: function() {
+      var me = this;
+      me.$el.html(me.template({
+        libros: me.collection.toJSON()
+      }));
+      return me;
+    }
+  });
+
+})(libros);
+```
+
+En este archivo estamos llamando a la plantilla "resultado", así que vamos a crear el archivo **libros/templates/resultado.hbs**.
+
+```html
+<script type="text/x-handlebars" id="libros-resultado-template">
+  <ul>
+  {{# each libros }}
+    <li>{{ name }}</li>
+  {{/ each }}
+  </ul>
+</script>
+```
+
+Y por último modificamos la plantilla **libros/templates/main.hbs** como sigue:
+
+```html
+<script type="text/x-handlebars-template" id="libros-main-template">
+  <div class="container">
+    <input type="text" id="libro">
+  </div>
+  <div id="resultado" class="container"></div>
+</script>
+```
+
+Ahora carga la url http://localhost:9300/#libros, ingresa un nombre de un libro y luego enter, debe añadirse a la lista de resultados un nuevo elemento y debe limpiarse el campo de texto.
 
 ### Internacionalización (i18n)
 
