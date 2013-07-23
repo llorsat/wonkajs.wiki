@@ -119,7 +119,7 @@ Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero defini
     routes: {
       'libros': 'main',
       //Aquí defines tu ruta y el nombre de la función que invocará:
-      'libros/ciencia': 'librosCiencia'
+      'libros/ciencia': 'ciencia'
     },
 
     main: function() {
@@ -130,10 +130,10 @@ Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero defini
     },
     
     //Aquí defines tu nueva función:
-    librosCiencia: function() {
+    ciencia: function() {
       //Esto sirve para mostrar una barra de progreso al cargar esta ruta
       App.loadingBar.show();
-      new views.librosCiencia({
+      new views.Ciencia({
         //Por default las vistas deben cargar en el contenedor, a menos que está fuera una subvista
         el: $('#container')
       });
@@ -145,6 +145,8 @@ Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero defini
 
 })(mod);
 ```
+
+### views.js
 
 Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos el archivo **views.js** y ponemos lo siguiente:
 
@@ -175,7 +177,7 @@ Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos 
   });
 
   //Aquí definimos nuestra nueva vista
-  views.librosCiencia = Bb.View.extend({
+  views.Ciencia = Bb.View.extend({
     //Definimos la plantilla a utilizar
     template: getTemplate('ciencia'),
     initialize: function() {
@@ -195,6 +197,44 @@ Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos 
 
 })(mod);
 ```
+
+### templates/
+
+Una vez definida nuestra vista, hay que escribir nuestra plantilla, para ello, vamos a crear el archivo **ciencia.hbs** en la carpeta templates.
+
+```hbs
+<script type="text/x-handlebars" id="libros-ciencia-template">
+  <!-- Vamos a hacer nuestro proyecto localizable, para ello usaremos el helper de handlebars __ -->
+  <h1>{{ __ "Libros de ciencia" }}</h1>
+  <h2>{{ __ "Esta es una sección para listar libros de ciencia" }}</h2>
+</script>
+```
+
+Con esto ya tenemos todo para que funcione nuestra nueva ruta y pinte en el contenedor principal el contenido de nuestra plantilla. Ahora solo corre el servidor y carga http://localhost:9300/#libros/ciencia
+
+### Internacionalización (i18n)
+
+Para que tu proyecto funcione con internacionalización, solo basta con editar el archivo package.json y en la sección de settings.i18n.languages añadir los códigos de idioma que desees soportar, por ejemplo:
+
+```json
+{
+  "settings": {
+    ...
+    "i18n": {
+      "languages": [
+        //Por default el proyecto de wonka soporta inglés, cambiemos el orden de los idiomas para que es sea el principal
+        "es",
+        "en"
+      ],
+      ...
+    },
+    ...
+  },
+  ...
+}
+```
+
+
 
 5. Namespaces
 6. Plantillas
