@@ -146,7 +146,7 @@ Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero defini
 })(mod);
 ```
 
-### views.js
+#### views.js
 
 Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos el archivo **views.js** y ponemos lo siguiente:
 
@@ -198,7 +198,7 @@ Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos 
 })(mod);
 ```
 
-### templates/
+#### templates/
 
 Una vez definida nuestra vista, hay que escribir nuestra plantilla, para ello, vamos a crear el archivo **ciencia.hbs** en la carpeta templates.
 
