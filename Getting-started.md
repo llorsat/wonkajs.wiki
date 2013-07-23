@@ -65,7 +65,7 @@ Para crear una aplicación nueva, es necesario colocarte dentro de la carpeta de
 $ wonkajs app books
 ```
 
-Cuando este comando es ejecutado, se crea un directorio, que contiene la [estructura de una aplicación|https://github.com/llorsat/wonkajs/wiki/Application], el router genera una ruta automaticamente que linkea una url en el proyecto con esta nueva aplicación.
+Cuando este comando es ejecutado, se crea un directorio, que contiene la [estructura de una aplicación](https://github.com/llorsat/wonkajs/wiki/Application), el router genera una ruta automaticamente que linkea una url en el proyecto con esta nueva aplicación.
 
 La nomenclatura es como sigue:
 
