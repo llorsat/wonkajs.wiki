@@ -27,13 +27,13 @@ Debe devolverte la versión 1.2.1 que es la más actual.
 Como primer paso vamos a crear un proyecto que pueda ayudarte a entender como funciona wonka, escribe en tu consola:
 
 ```sh
-$ wonkajs project demo
+$ wonkajs project biblioteca
 ```
 
 Con esto se creará una carpeta llamada demo en tu directorio actual, con la siguiente estructura de archivos:
 
 ```
-demo:
+biblioteca:
   core/
   icons/
   main/
@@ -76,16 +76,16 @@ Una aplicación es una sección dentro de tu proyecto, por ejemplo si haces una 
 * usuarios
 * libros
 
-Para el caso de nuestro demo, vamos a crear una aplicación llamada "mod", esto lo puedes hacer con el comando:
+Para el caso de nuestro demo, vamos a crear una aplicación llamada "libros", esto lo puedes hacer con el comando:
 
 ```sh
-$ wonkajs app mod
+$ wonkajs app libros
 ```
 
-Una vez ejecutado el comando, a la estructura de tu proyecto se añadirá otra carpeta llamada "mod", con la siguiente arquitectura:
+Una vez ejecutado el comando, a la estructura de tu proyecto se añadirá otra carpeta llamada "libros", con la siguiente arquitectura:
 
 ```
-mod:
+libros:
   templates/
     main.hbs
   models.js
@@ -95,13 +95,107 @@ mod:
   init.js
 ```
 
-Te explicaremos un poco como funciona esta aplicación. Cuando ingresas a la url:
+Ahora puedes visitar tu aplicación en la url:
 
-http://localhost:9300/#mod
+http://localhost:9300/#libros
 
-Esta url llama a una ruta llamada "mod" definida dentro del archivo **router.js**, esta ruta "mod" ejecuta un método llamado main, que a su vez carga la vista "Main", que se encuentra definida en el archivo **views.js** y esta vista a su vez pinta en el navegador el contenido de la plantilla **main.hbs**
+Ahora es momento de explicar un poco como funciona esta aplicación.
 
-4. Applicaciones
+Cuando ingresas a la url http://localhost:9300/#libros, esta url llama a una ruta llamada "libros" definida dentro del archivo **router.js**, esta ruta "libros" ejecuta un método llamado "main", que carga la vista "Main", definida en el archivo **views.js** y esta vista a su vez pinta en el navegador el contenido de la plantilla **main.hbs**.
+
+Este flujo se repite para toda aplicación que crees dentro de tu proyecto.
+
+Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero definiendo en **router.js** una url y una función que invocará esta ruta al ser visitada:
+
+#### router.js
+
+```js
+(function(namespace) {
+
+  var views = namespace.views;
+
+  var Router = Backbone.Router.extend({
+    
+    routes: {
+      'libros': 'main',
+      //Aquí defines tu ruta y el nombre de la función que invocará:
+      'libros/ciencia': 'librosCiencia'
+    },
+
+    main: function() {
+      App.loadingBar.show();
+      new views.Main({
+        el: $('#container')
+      });
+    },
+    
+    //Aquí defines tu nueva función:
+    librosCiencia: function() {
+      //Esto sirve para mostrar una barra de progreso al cargar esta ruta
+      App.loadingBar.show();
+      new views.librosCiencia({
+        //Por default las vistas deben cargar en el contenedor, a menos que está fuera una subvista
+        el: $('#container')
+      });
+    }
+
+  });
+
+  new Router();
+
+})(mod);
+```
+
+Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos el archivo **views.js** y ponemos lo siguiente:
+
+```js
+(function(namespace) {
+
+  var views = namespace.views;
+  var collections = namespace.collections;
+  var models = namespace.models;
+
+  var getTemplate = function(name) {
+    return hbs.compile($('#libros-' + name + '-template').html());
+  }
+
+  views.Main = Bb.View.extend({
+    template: getTemplate('main'),
+    initialize: function() {
+      var me = this;
+      me.render();
+    },
+    render: function() {
+      var me = this;
+      me.$el.html(me.template());
+      App.loadingBar.set(100);
+      App.loadingBar.changed(App.loadingBar.hide);
+      return me;
+    }
+  });
+
+  //Aquí definimos nuestra nueva vista
+  views.librosCiencia = Bb.View.extend({
+    //Definimos la plantilla a utilizar
+    template: getTemplate('ciencia'),
+    initialize: function() {
+      var me = this;
+      me.render();
+    },
+    render: function() {
+      var me = this;
+      //Aquí llenamos nuestro contenedor con el contenido de la plantilla
+      me.$el.html(me.template({}));
+      //Una vez que ha cargado nuestra vista, quitamos la barra de carga
+      App.loadingBar.set(100);
+      App.loadingBar.changed(App.loadingBar.hide);
+      return me;
+    }
+  });
+
+})(mod);
+```
+
 5. Namespaces
 6. Plantillas
 7. Vistas
