@@ -2,15 +2,13 @@
 
 > Wonka.js te permite escribir webapps de forma modularizada durante el desarrollo y para producción comprimir todo tu proyecto.
 
-### Requerimentos
+### Instalar
 
 Wonka.js no es un framework node.js, pero ha sido construido con ayuda de node.js para que sea usado en línea de comandos, por lo que para instalarlo requieres node.js y npm:
 
 [Sigue estas instrucciones para instalar node.js y npm en tu sistema operativo.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
-### Instalar
-
-Instala wonka.js como un módulo de node global, en tu consola escribe lo siguiente:
+Ahora que ya tienes node.js, falta instalar wonka.js, en tu consola escribe lo siguiente:
 
 ```
 $ sudo npm install -g wonkajs
