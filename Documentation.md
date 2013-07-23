@@ -1,6 +1,6 @@
 > Wonka.js is a javascript client-side framework, built to enhance the experience to develop webapps, prioring fun, productivity, team work and clean code. Wonka.js works with convention over configuration and has inside many popular libraries like Backbone, jQuery, Handlebars and Bootstrap.
 
-> Wonka.js allow you write webapps modularized while developing and compress for production.
+> Wonka.js allow you write webapps modularized while development and compress for production.
 
 ### Install
 
