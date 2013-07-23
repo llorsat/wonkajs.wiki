@@ -7,14 +7,12 @@
 * [Componentes](http://github.com/llorsat/wonkajs/wiki/Componentes)
 * [Bibliotecas de terceros](http://github.com/llorsat/wonkajs/wiki/Bibliotecas-de-terceros)
 * [Producción](http://github.com/llorsat/wonkajs/wiki/Producción)
+* [Wonka API reference](http://github.com/llorsat/wonkajs/wiki/api)
 
-#### Aún más
-
-Para conocer aún más de wonka y las bibliotecas que contiene, te dejamos estas ligas:
+#### 3th party documentation
 
 * [Backbone](http://backbonejs.org)
 * [Underscore](http://underscorejs.org)
 * [Handlebars](http://handlebarsjs.org)
 * [jQuery](http://jquery.com)
 * [Bootstrap](twitter.github.io/bootstrap)
-* [Wonka API reference]()
