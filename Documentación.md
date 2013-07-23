@@ -489,3 +489,14 @@ deploy:
 ```
 
 Esta carpeta puedes subirla en cualquier servidor de contenido estático y ya está, tienes tu aplicación corriendo. Felicidades!
+
+### Aún más
+
+Para conocer aún más de wonka, te dejamos estas ligas:
+
+* [Backbone](http://backbonejs.org)
+* [Underscore](http://underscorejs.org)
+* [Handlebars](http://handlebarsjs.org)
+* [jQuery](http://jquery.com)
+* [Bootstrap](twitter.github.io/bootstrap)
+* [Wonka API reference]()
