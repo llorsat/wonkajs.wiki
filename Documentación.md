@@ -1,27 +1,3 @@
-> Wonka.js is a javascript client-side framework, built to enhance the experience to develop webapps, prioring fun, productivity, team work and clean code. Wonka.js works with convention over configuration and has inside many popular libraries like Backbone, jQuery, Handlebars and Bootstrap.
-
-> Wonka.js allow you write webapps modularized while developing and compress for production.
-
-### Install
-
-Wonka.js is not a node.js framework, but has been built white node.js help to be used into command line, so you need to install node and npm.
-
-[Follow these instructions to install node an npm on your OS.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
-
-Now that node and npm has been installed, just need to install wonka.js, write on your shell:
-
-```sh
-$ sudo npm install -g wonkajs
-```
-
-Verify that wonka has been installed successfully, run:
-
-```sh
-$ wonkajs --version
-```
-
-This command will return 1.2.0 that's our last release.
-
 > Wonka.js es un framework javascript client-side hecho para mejorar la experiencia de programar webapps, priorizando la diversión, productividad, trabajo en equipo y código limpio. Wonka.js trabaja con convención sobre configuración y tiene dentro bibliotecas javascript populares como Backbone, jQuery, Handlebars y Bootstrap.
 
 > Wonka.js te permite escribir webapps de forma modularizada durante el desarrollo y para producción comprimir todo tu proyecto.
@@ -71,6 +47,8 @@ demo:
   index.hbs
 ```
 
+### Correr el servidor
+
 Para correr el proyecto, solo basta con ejecutar el comando:
 
 ```sh
@@ -91,6 +69,37 @@ En ese caso, puedes ver tu proyecto en la url:
 
 http://localhost:9700
 
+### Crear una aplicación
+
+Una aplicación es una sección dentro de tu proyecto, por ejemplo si haces una aplicación de biblioteca, podría haber las siguientes aplicaciones:
+
+* usuarios
+* libros
+
+Para el caso de nuestro demo, vamos a crear una aplicación llamada "mod", esto lo puedes hacer con el comando:
+
+```sh
+$ wonkajs app mod
+```
+
+Una vez ejecutado el comando, a la estructura de tu proyecto se añadirá otra carpeta llamada "mod", con la siguiente arquitectura:
+
+```
+mod:
+  templates/
+    main.hbs
+  models.js
+  collections.js
+  views.js
+  router.js
+  init.js
+```
+
+Te explicaremos un poco como funciona esta aplicación. Cuando ingresas a la url:
+
+http://localhost:9300/#mod
+
+Esta url llama a una ruta llamada "mod" definida dentro del archivo **router.js**, esta ruta "mod" ejecuta un método llamado main, que a su vez carga la vista "Main", que se encuentra definida en el archivo **views.js** y esta vista a su vez pinta en el navegador el contenido de la plantilla **main.hbs**
 
 4. Applicaciones
 5. Namespaces
