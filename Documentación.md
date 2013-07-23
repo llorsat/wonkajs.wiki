@@ -289,10 +289,17 @@ Para añadir una biblioteca, son muchos menos pasos:
 * Abre el archivo **package.json** y en la sección **environment.libraries** añade el nombre de los archivos **.js** que hayas agregado a la carpeta **libraries**.
 * Listo, haz terminado de añadir tu biblioteca.
 
+Si quieres añadir una biblioteca desde algún CDN:
+
+* Abre el archivo **index.hbs**.
+* Antes del cierre de la etiqueta body(</body>), agregar tu código para llamar la biblioteca, P.E. <script src="http://maps.googleapis.com/maps/api/js?sensor=true" type="text/javascript"></script>
+* Guarda cambios y listo!
+
+#### 
+
 5. Namespaces
 8. Modelos
 9. Colecciones
-12. Fuentes, imagenes and hojas de estilo
-13. Add javascript 3th party libraries
+
 14. Production
 15. Internals
