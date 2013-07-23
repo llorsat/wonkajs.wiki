@@ -7,7 +7,7 @@
 * [Componentes](http://github.com/llorsat/wonkajs/wiki/Componentes)
 * [Bibliotecas de terceros](http://github.com/llorsat/wonkajs/wiki/Bibliotecas-de-terceros)
 * [Producción](http://github.com/llorsat/wonkajs/wiki/Producción)
-* [Wonka API reference](http://github.com/llorsat/wonkajs/wiki/api)
+* [Wonka API](http://github.com/llorsat/wonkajs/wiki/api)
 
 #### 3th party documentation
 
