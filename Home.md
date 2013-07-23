@@ -2,10 +2,10 @@
 
 > Wonka.js te permite escribir webapps de forma modularizada durante el desarrollo y para producción comprimir todo tu proyecto.
 
-* [Primeros pasos](http://https://github.com/llorsat/wonkajs/wiki/Primeros pasos)
+* [Primeros pasos](http://https://github.com/llorsat/wonkajs/wiki/Primeros-pasos)
 * [Internacionalización](http://https://github.com/llorsat/wonkajs/wiki/Internacionalización)
 * [Componentes](http://https://github.com/llorsat/wonkajs/wiki/Componentes)
-* [Bibliotecas de terceros](http://https://github.com/llorsat/wonkajs/wiki/Bibliotecas de terceros)
+* [Bibliotecas de terceros](http://https://github.com/llorsat/wonkajs/wiki/Bibliotecas-de-terceros)
 * [Producción](http://https://github.com/llorsat/wonkajs/wiki/Producción)
 
 ### Aún más
