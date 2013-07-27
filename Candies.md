@@ -6,7 +6,7 @@ Install candies is easy:
 wonkajs candy auth
 ```
 
-We have a candies repository index on (http://candies.wonkajs.com)[http://candies.wonkajs.com].
+We have a candies repository index on http://candies.wonkajs.com.
 
 If you want to upload any candy for any purpose, follow the next steps:
 
