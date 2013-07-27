@@ -211,7 +211,7 @@ Now we've finished everything to make our new route works and draw the template 
 
 #### collections.js
 
-Now we'll modify the template that is draw when the url http://localhost:9300/#books loads, let's add the capacity to add a book inside a books list.
+Now we'll modify the template that is draw when the url http://localhost:9300/#books loads, let's add the feature to add a book inside a books list.
 
 Let's declare our collection on **books/collections.js**:
 
