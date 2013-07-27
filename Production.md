@@ -4,7 +4,7 @@ To send your project to production, we give you an useful command:
 $ wonkajs deploy
 ```
 
-This create a folder called **deploy** with your code compressed and copy your fonts, images, languages and icons folders too.
+This create a folder called **deploy** with your code compressed and copy your fonts, images, languages and icons folders into.
 
 
 ```
