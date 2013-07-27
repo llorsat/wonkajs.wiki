@@ -41,7 +41,7 @@ Save the file and run the server. Now to test it, you'll need the browser consol
 setLanguage('es'); location.reload(true)
 ```
 
-Now you'll read the page in english, write the same with code 'en':
+Now you'll read the page in spanish, write the same with code 'en':
 
 ```js
 setLanguage('en'); location.reload(true)
