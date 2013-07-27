@@ -26,7 +26,7 @@ $ wonkajs i18n
 
 This will generate one file for each language code defined on package.json, wonka by default load the original string and if there's any value for this string, then load the value assigned on the language file.
 
-Let's edit the file **libraries/es.json**, isn't necessary translate the file **libraries/en.json**, because our default language is "en" and the string that we wrote are english too.
+Let's edit the file **languages/es.json**, isn't necessary translate the file **languages/en.json**, because our default language is "en" and the string that we wrote are english too.
 
 ```json
 {
