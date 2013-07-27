@@ -130,7 +130,7 @@ If you want to add another url on this application, you could do it. First defin
     science: function() {
       //We show a progress bar to indicate that our web project is loading
       App.loadingBar.show();
-      new views.Ciencia({
+      new views.Science({
         //By default the views must load on the #container selector, unless the view acts as subview
         el: $('#container')
       });
@@ -140,7 +140,7 @@ If you want to add another url on this application, you could do it. First defin
 
   new Router();
 
-})(mod);
+})(books);
 ```
 
 #### views.js
@@ -192,12 +192,12 @@ We've defined the route and function, now we have to write the view, so we open 
     }
   });
 
-})(mod);
+})(books);
 ```
 
 #### templates/
 
-Our view is ready, but we have to write the template, so let's create a new file on the templates folder called **ciencia.hbs**.
+Our view is ready, but we have to write the template, so let's create a new file on the templates folder called **science.hbs**.
 
 ```hbs
 <script type="text/x-handlebars" id="books-science-template">
