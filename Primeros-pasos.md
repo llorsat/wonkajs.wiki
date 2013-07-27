@@ -139,7 +139,7 @@ Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero defini
 
   new Router();
 
-})(mod);
+})(libros);
 ```
 
 #### views.js
@@ -191,7 +191,7 @@ Una vez definida la ruta y la función, hay que escribir nuestra vista, abrimos 
     }
   });
 
-})(mod);
+})(libros);
 ```
 
 #### templates/
@@ -224,7 +224,7 @@ Para esto, vamos a declarar primero nuestra colección en el archivo **libros/co
     model: models.Libro
   });
 
-})(mod);
+})(libros);
 ```
 
 #### models.js
@@ -239,7 +239,7 @@ Vamos a definir nuestro modelo que será el tipo de estructura que contendra nue
   //TODO: Add models below
   models.Libro = Bb.Model.extend({});
 
-})(mod);
+})(libros);
 ```
 
 Ahora vamos a modificar la vista principal "Main" en el archivo **libros/views.js**:
@@ -255,7 +255,7 @@ Ahora vamos a modificar la vista principal "Main" en el archivo **libros/views.j
   var ENTER = 13;
 
   var getTemplate = function(name) {
-    return hbs.compile($('#mod-' + name + '-template').html());
+    return hbs.compile($('#libros-' + name + '-template').html());
   }
 
   views.Main = Bb.View.extend({
