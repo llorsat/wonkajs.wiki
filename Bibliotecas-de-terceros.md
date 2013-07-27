@@ -23,5 +23,5 @@ Para añadir una biblioteca, son muchos menos pasos:
 Si quieres añadir una biblioteca desde algún CDN:
 
 * Abre el archivo **index.hbs**.
-* Antes del cierre de la etiqueta body(</body>), agregar tu código para llamar la biblioteca, P.E. <script src="http://maps.googleapis.com/maps/api/js?sensor=true" type="text/javascript"></script>
+* Antes del cierre de la etiqueta body, agregar tu código para llamar la biblioteca, P.E. ```<script src="http://maps.googleapis.com/maps/api/js?sensor=true" type="text/javascript"></script>```
 * Guarda cambios y listo!
