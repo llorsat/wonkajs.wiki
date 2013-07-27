@@ -10,7 +10,9 @@ We have a candies repository index on (http://candies.wonkajs.com)[http://candie
 
 If you want to upload any candy for any purpose, follow the next steps:
 
-If you want to create a candy, you need to write a package.json file, where well be set which stylesheets, fonts, stylesheets and libraries will be import, for example:
+Write an application that works inside a wonka project, put your stylesheets, images, fonts and libraries normaly.
+
+Then, if you want to create a candy, you need to write a package.json file, where well be set which stylesheets, fonts, stylesheets and libraries will be import, for example:
 
 ```json
 {
