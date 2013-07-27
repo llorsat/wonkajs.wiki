@@ -226,7 +226,7 @@ Let's declare our collection on **books/collections.js**:
     model: models.Book
   });
 
-})(mod);
+})(books);
 ```
 
 #### models.js
@@ -241,10 +241,10 @@ Let's define the model, that is the kind of objetcts that our collection will co
   //TODO: Add models below
   models.Book = Bb.Model.extend({});
 
-})(mod);
+})(books);
 ```
 
-Now, let's make a modifications to the "Main" view on **libros/views.js**:
+Now, let's make a modifications to the "Main" view on **books/views.js**:
 
 ```js
 (function(namespace) {
@@ -313,7 +313,7 @@ Now, let's make a modifications to the "Main" view on **libros/views.js**:
     }
   });
 
-})(libros);
+})(books);
 ```
 
 On this file we are calling the result template, so let's create the file **books/templates/result.hbs**.
