@@ -26,7 +26,7 @@ $ wonkajs i18n
 
 Una vez hecho, generará 1 archivo por cada codigo de idioma que hayamos definido en el package.json, por default wonka carga la cadena original y si existe un valor para esta cadena, entonces carga el valor asignado en el archivo de idioma correspondiente.
 
-Vamos a modificar el archivo **libraries/en.json**, no es necesario traducir **libraries/es.json**, ya que nuestro idioma por default es español y las cadenas que escribimos en nuestro archivo **hbs** están en español.
+Vamos a modificar el archivo **languages/en.json**, no es necesario traducir **languages/es.json**, ya que nuestro idioma por default es español y las cadenas que escribimos en nuestro archivo **hbs** están en español.
 
 ```json
 {
