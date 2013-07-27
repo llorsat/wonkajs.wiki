@@ -1,36 +1,36 @@
-Vamos a suponer que quieres llamar a dos vistas con el nombre "Resultado", pero una va a servir para mostrar una lista de resultados para usuarios y otra para libros, siendo así, comunmente tendríamos que escribir lo siguiente:
+For a minute think that you want to call two views with name "Result", but one will be used to show an users list and another books list. The easiest is write:
 
 ```js
-window.ResultadoUsuarios = Bb.View.extend({...});
-window.ResultadoLibros = Bb.View.extend({...});
+window.UsersResult = Bb.View.extend({...});
+window.BooksResult = Bb.View.extend({...});
 ```
 
-Pero como wonka da la premisa de modularizar, podemos simplemente crear dos aplicaciones:
+But wonka give priority to modularize,so you can simply create two applications:
 
 ```sh
-$ wonkajs project usuarios
-$ wonkajs project libros
+$ wonkajs project users
+$ wonkajs project books
 ```
 
-Y en cada **views.js** de estas dos aplicaciones, definir la vista llamada "Resultado", sin necesidad de componer un nombre.
+And write on **views.js** inside each application, a view called "Result":
 
 ```js
 ...
-  views.Resultado = Bb.View.extend({...});
+  views.Result = Bb.View.extend({...});
 ...
 ```
 
-Y si tenemos una tercera aplicación y queremos llamar a la vista Resultado de cada aplicación, podríamos hacer lo siguiente:
+And if we have a third application and we want to call the view Result on each application, we could do:
 
 ```js
-new libros.views.Resultado();
-new usuarios.views.Resultado();
+new books.views.Result();
+new users.views.Result();
 ```
 
-Y si quieres invocar la vista "Resultado" dentro de cada **views.js** puedes llamarlas simplemente haciendo:
+And if you want to call it inside the same **views.js**, simply:
 
 ```js
-new views.Resultado();
+new views.Result();
 ```
 
-Esta capacidad está disponible gracias a la declaración de namespaces junto a cada aplicación que se crea en el proyecto, la declaración del namespace de tu proyecto se encuentra en el archivo **init.js**, por lo que es importante que no borres este archivo, o el contenido en él.
+This feature is available thanks to namespace declaration on each application created inside your project, the namespace declaration for your application is on **init.js** file, so don't remove the file or their content.
