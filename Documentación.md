@@ -9,7 +9,7 @@
 * [Producción](http://github.com/llorsat/wonkajs/wiki/Producción)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
 
-#### 3th party documentation
+#### Documentación de terceros
 
 * [Backbone](http://backbonejs.org)
 * [Underscore](http://underscorejs.org)
