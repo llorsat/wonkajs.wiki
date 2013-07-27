@@ -9,7 +9,6 @@
 * [Components](http://github.com/llorsat/wonkajs/wiki/Components)
 * [3th party libraries](http://github.com/llorsat/wonkajs/wiki/3th-party-libraries)
 * [Production](http://github.com/llorsat/wonkajs/wiki/Production)
-* [Wonka candies](http://github.com/llorsat/wonkajs/wiki/Candies)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
 
 #### 3th party documentation
