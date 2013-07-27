@@ -55,7 +55,7 @@ Now, visit your project on the next url:
 
 http://localhost:9300
 
-If for any reason, the port 9300 is unavailable, you can run:
+If for any reason, the port 9300 is unavailable, you can choose another port:
 
 ```sh
 $ wonkajs server 9700
