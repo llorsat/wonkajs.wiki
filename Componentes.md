@@ -1,36 +1,36 @@
-For a minute think that you want to call two views with name "Result", but one will be used to show an users list and another books list. The easiest is write:
+Imagina que quieres llamar a dos vistas con el mismo nombre "Resultado", pero una será usada para listar libros y otra para usuarios, lo más obvio sería:
 
 ```js
-window.UsersResult = Bb.View.extend({...});
-window.BooksResult = Bb.View.extend({...});
+window.ResultadoUsuarios = Bb.View.extend({...});
+window.ResultadoLibros = Bb.View.extend({...});
 ```
 
-But wonka give priority to modularize,so you can simply create two applications:
+Pero wonka prioriza la modularización, asi que lo correcto es crear dos aplicaciones:
 
 ```sh
-$ wonkajs project users
-$ wonkajs project books
+$ wonkajs project usuarios
+$ wonkajs project libros
 ```
 
-And write on **views.js** inside each application, a view called "Result":
+Y en el archivo **views.js** de cada aplicación escribir la vista llamada "Resultado":
 
 ```js
 ...
-  views.Result = Bb.View.extend({...});
+  views.Resultado = Bb.View.extend({...});
 ...
 ```
 
-And if we have a third application and we want to call the view Result on each application, we could do:
+Y si existiera una tercera aplicación que invoca a los resultados de libros y de usuarios, simplemente se podría hacer:
 
 ```js
-new books.views.Result();
-new users.views.Result();
+new libros.views.Resultado();
+new usuarios.views.Resultado();
 ```
 
-And if you want to call it inside the same **views.js**, simply:
+Y si quisieras llamar la vista "Resultado" dentro del mismo **views.js**, solo basta con:
 
 ```js
 new views.Result();
 ```
 
-This feature is available thanks to namespace declaration on each application created inside your project, the namespace declaration for your application is on **init.js** file, so don't remove the file or their content.
+Esta caracteristica está disponible gracias a la declaración de namespaces en cada aplicación dentro del proyecto, la declaración se encuentra en el archivo **init.js**, asi que no elimines el archivo, o su contenido.
