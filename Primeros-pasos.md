@@ -130,7 +130,7 @@ Si quieres añadir otra url a esta aplicación, podrías hacerlo, primero defini
       //Esto sirve para mostrar una barra de progreso al cargar esta ruta
       App.loadingBar.show();
       new views.Ciencia({
-        //Por default las vistas deben cargar en el contenedor, a menos que está fuera una subvista
+        //Por default las vistas deben cargar en el contenedor, a menos que ésta fuera una subvista
         el: $('#container')
       });
     }
@@ -202,11 +202,11 @@ Una vez definida nuestra vista, hay que escribir nuestra plantilla, para ello, v
 <script type="text/x-handlebars" id="libros-ciencia-template">
   <!-- Vamos a hacer nuestro proyecto localizable, para ello usaremos el helper de handlebars __ -->
   <h1>{{ __ "Libros de ciencia" }}</h1>
-  <h2>{{ __ "Esta es una sección para listar libros de ciencia" }}</h2>
+  <h2>{{ __ "Ésta es una sección para listar libros de ciencia" }}</h2>
 </script>
 ```
 
-Con esto ya tenemos todo para que funcione nuestra nueva ruta y pinte en el contenedor principal el contenido de nuestra plantilla. Ahora solo corre el servidor y carga http://localhost:9300/#libros/ciencia
+Con esto ya tenemos todo para que funcione nuestra nueva ruta y pinte en el contenedor principal, el contenido de nuestra plantilla. Ahora solo corre el servidor y carga http://localhost:9300/#libros/ciencia
 
 #### collections.js
 Ahora vamos a añadir a la pantalla que se muestra cuando carga la url http://localhost:9300/#libros, la capacidad de añadir un libro a una lista de libros y que en cuanto la agreguemos, se muestre en la lista de resultados.
@@ -229,7 +229,7 @@ Para esto, vamos a declarar primero nuestra colección en el archivo **libros/co
 
 #### models.js
 
-Vamos a definir nuestro modelo que será el tipo de estructura que contendra nuestra colección.
+Vamos a definir nuestro modelo que será el tipo de estructura que contendrá nuestra colección.
 
 ```js
 (function(namespace) {
