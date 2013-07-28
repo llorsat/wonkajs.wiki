@@ -1,4 +1,4 @@
-Para que tu proyecto funcione con internacionalización(i18n), solo basta con editar el archivo package.json y en la sección de settings.i18n.languages añadir los códigos de idioma que desees soportar, por ejemplo:
+Para que tu proyecto funcione con internacionalización(i18n), sólo basta con editar el archivo package.json y en la sección de settings.i18n.languages añadir los códigos de idioma que desees soportar, por ejemplo:
 
 ```json
 {
