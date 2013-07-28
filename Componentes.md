@@ -5,7 +5,7 @@ window.ResultadoUsuarios = Bb.View.extend({...});
 window.ResultadoLibros = Bb.View.extend({...});
 ```
 
-Pero wonka prioriza la modularización, asi que lo correcto es crear dos aplicaciones:
+Pero wonka prioriza la modularización, así que lo correcto es crear dos aplicaciones:
 
 ```sh
 $ wonkajs project usuarios
@@ -27,10 +27,10 @@ new libros.views.Resultado();
 new usuarios.views.Resultado();
 ```
 
-Y si quisieras llamar la vista "Resultado" dentro del mismo **views.js**, solo basta con:
+Y si quisieras llamar la vista "Resultado" dentro del mismo **views.js**, sólo basta con:
 
 ```js
 new views.Result();
 ```
 
-Esta caracteristica está disponible gracias a la declaración de namespaces en cada aplicación dentro del proyecto, la declaración se encuentra en el archivo **init.js**, asi que no elimines el archivo, o su contenido.
+Ésta característica está disponible gracias a la declaración de namespaces en cada aplicación dentro del proyecto, la declaración se encuentra en el archivo **init.js**, así que no elimines el archivo, o su contenido.
