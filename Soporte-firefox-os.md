@@ -10,7 +10,7 @@ $ wonkajs project library
 
 En la versión 1.2.1 se crea un archivo **manifest.webapp** que es usado durante el proceso de instalación de Firefox OS.
 
-También hemos añadido un boton de instalación para desplegar cuando tu proyecto corre en Firefox OS.
+También hemos añadido un botón de instalación para desplegar cuando tu proyecto corre en Firefox OS.
 
 Si no quieres mostrar el botón de instalación, solamente abre el archivo **package.json** y cambia el valor de  **settings.installable** a false.
 
