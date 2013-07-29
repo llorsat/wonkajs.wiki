@@ -8,7 +8,7 @@
 * [Internacionalization](http://github.com/llorsat/wonkajs/wiki/Internacionalization)
 * [Components](http://github.com/llorsat/wonkajs/wiki/Components)
 * [3th party libraries](http://github.com/llorsat/wonkajs/wiki/3th-party-libraries)
-* [Firefox OS support](http://github.com/llorsat/wonkajs/wiki/fxos-en)
+* [Firefox OS support](https://github.com/llorsat/wonkajs/wiki/Firefox-OS-Support)
 * [Production](http://github.com/llorsat/wonkajs/wiki/Production)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
 
