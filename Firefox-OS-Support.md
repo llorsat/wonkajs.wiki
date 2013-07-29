@@ -14,4 +14,4 @@ Also, we've added an installation button to display on your website, when it loa
 
 If you don't want to display this installation button, just open **package.json** file and change the value of **settings.installable** to false.
 
-If you want to read more about Firefox OS: http://developers.mozilla.org.
+If you want to read more about Firefox OS: https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS.
