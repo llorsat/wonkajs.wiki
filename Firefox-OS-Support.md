@@ -12,6 +12,6 @@ You get on 1.2.1 version an additional file called **manifest.webapp** that's us
 
 Also, we've added an installation button to display on your website, when it loads on Firefox OS.
 
-If you don't want to display this installation button, just change the value of **settings.installable** to false on **package.json** file.
+If you don't want to display this installation button, just open **package.json** file and change the value of **settings.installable** to false.
 
 If you want to read more about Firefox OS: http://developers.mozilla.org.
