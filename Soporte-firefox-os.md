@@ -14,4 +14,4 @@ También hemos añadido un boton de instalación para desplegar cuando tu proyec
 
 Si no quieres mostrar el botón de instalación, solamente abre el archivo **package.json** y cambia el valor de  **settings.installable** a false.
 
-Si quieres saber más sobre Firefox OS: http://developers.mozilla.org.
+Si quieres saber más sobre Firefox OS: https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS.
