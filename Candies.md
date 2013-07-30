@@ -3,7 +3,7 @@ On Wonka you can install 3th party applications as known as CANDIES, for many pu
 Install candies is easy:
 
 ```sh
-wonkajs candy auth
+$ wonkajs candy auth
 ```
 
 We have a candies repository index on http://candies.wonkajs.com.
