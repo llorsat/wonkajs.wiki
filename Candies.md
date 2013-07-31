@@ -35,7 +35,7 @@ Then, if you want to create a candy, you need to write a package.json file, wher
 }
 ```
 
-Then run the command:
+Then run on your project directory, the command:
 
 ```sh
 $ wonkajs package auth
