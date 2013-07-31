@@ -35,7 +35,7 @@ Luego, si quieres crear un candy, necesitas escribir en la carpeta de aplicació
 }
 ```
 
-Por último corre el comando:
+Por último corre, en el directorio del proyecto el comando:
 
 ```sh
 $ wonkajs package auth
