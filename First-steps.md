@@ -342,26 +342,14 @@ Now load the url http://localhost:9300/#books, type a book name and then press E
 
 Wonka.js since version 1.2.1 give support to firefox os, we've been working to enhance this feature and right now you can enjoy this awesome work.
 
-When you create the project, you get an manifest.webapp, that looks like:
+Firefox OS allow you to install application on device in two ways, one is an hosted app and another is the packaged app.
 
-```json
-{
-  "name": "Library",
-  "version": "1.0",
-  "description": "App demo",
-  "launch_path": "/index.html",
-  "icons": {
-    "30": "/icons/icon-30.png",
-    "60": "/icons/icon-60.png",
-    "128": "/icons/icon-128.png"
-  },
-  "developer": {
-    "name": "@jceb",
-    "url": "http://url.com"
-  },
-  "installs_allowed_from": [
-    "*"
-  ],
-  "default_locale": "en"
-}
-```
+Hosted app means that your code is allocated on any server on internet that serve your project.
+
+Packaged app means that you have zipped your project and upload it to marketplace.firefox.com.
+
+It's important that you consider the parameter "fxos_type" that's into **package.json**, if you set to "hosted", it means that you want to submit an app as hosted app. And when you open your project on firefox os web browser, your project will show an "install" button to install it on device.
+
+If you set "fxos_type" to "packaged", it means that you want to submit an app as packaged app and your project wont show any "install" button, because the installation will be done via marketplace.
+
+Set the attribute "fxos_type" doesn't means that you can't serve your project via web. This is just to determine if your project will show the install button or not.
