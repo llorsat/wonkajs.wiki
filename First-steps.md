@@ -348,8 +348,4 @@ Hosted app means that your project is on the web.
 
 Packaged app means that you have zipped your project and upload it to marketplace.firefox.com.
 
-It's important that you consider the parameter "fxos_type" for your project, that's into **package.json**, if you set to "hosted", it means that you want to submit an app as hosted app. And when you open your project on firefox os web browser, your project will show an "install" button to install it on device.
-
-If you set "fxos_type" to "packaged", it means that you want to submit an app as packaged app and your project wont show any "install" button, because the installation will be done via marketplace.
-
-Set the attribute "fxos_type" doesn't means that you can't serve your project via web. This is just to determine if your project will show the install button or not.
+In case you determine that your application will be an hosted app, you need to set the attribute "install_button" on the **package.json** as true, otherwise, if you want your app as packaged app, set the "install_button" to false.
