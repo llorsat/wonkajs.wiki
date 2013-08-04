@@ -32,10 +32,7 @@ With this will be created a new folder called library on your current path, with
 library:
   core/
   icons/
-  main/
   stylesheets/
-  fonts/
-  images/
   libraries/
   root/
   manifest.webapp
