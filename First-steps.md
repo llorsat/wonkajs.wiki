@@ -338,5 +338,30 @@ And finally, we modify the template **books/templates/main.hbs** as follow:
 
 Now load the url http://localhost:9300/#books, type a book name and then press ENTER, this name must be added to the books list below and the textfield must be cleared.
 
-## Firefox OS support
+### Firefox OS support
 
+Wonka.js since version 1.2.1 give support to firefox os, we've been working to enhance this feature and right now you can enjoy this awesome work.
+
+When you create the project, you get an manifest.webapp, that looks like:
+
+```json
+{
+  "name": "Library",
+  "version": "1.0",
+  "description": "App demo",
+  "launch_path": "/index.html",
+  "icons": {
+    "30": "/icons/icon-30.png",
+    "60": "/icons/icon-60.png",
+    "128": "/icons/icon-128.png"
+  },
+  "developer": {
+    "name": "@jceb",
+    "url": "http://url.com"
+  },
+  "installs_allowed_from": [
+    "*"
+  ],
+  "default_locale": "en"
+}
+```
