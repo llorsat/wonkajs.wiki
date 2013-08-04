@@ -6,6 +6,8 @@ Install candies is easy:
 $ wonkajs candy auth
 ```
 
+**Consider** that if the candy that you have installed, include stylesheets, you have to import them into **stylesheets/ui.less**.
+
 We have a candies repository index on http://candies.wonkajs.com, where you can find many candies for any porpuse.
 
 We have two categories for the candies **app** and **library**.
