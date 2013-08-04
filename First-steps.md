@@ -337,3 +337,6 @@ And finally, we modify the template **books/templates/main.hbs** as follow:
 ```
 
 Now load the url http://localhost:9300/#books, type a book name and then press ENTER, this name must be added to the books list below and the textfield must be cleared.
+
+## Firefox OS support
+
