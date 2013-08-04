@@ -9,10 +9,7 @@ This create a folder called **deploy** with your code compressed and copy your f
 
 ```
 deploy:
-  fonts/
-  images/
   icons/
-  languages/
   index.html
   main.css
   main.js
