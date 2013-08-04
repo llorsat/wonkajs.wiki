@@ -338,3 +338,15 @@ Y por último modificamos la plantilla **libros/templates/main.hbs** como sigue:
 ```
 
 Ahora carga la url http://localhost:9300/#libros, ingresa un nombre de un libro y luego enter, debe añadirse a la lista de resultados un nuevo elemento y debe limpiarse el campo de texto.
+
+### Firefox OS
+
+Wonka.js desde la versión 1.2.1 ofrece soporte para firefox os, hemos estado trabajando para mejorar este feature y ahora puedes disfrutar de este increible trabajo.
+
+Firefox OS te permite instalar aplicaciones de dos manera, una es como aplicación remota y otra como aplicación empaquetada.
+
+Aplicación remota(Hosted app) quiere decir que tu proyecto está en la web.
+
+Aplicación empaquetada(Packaged app) quiere decir que comprimiste tus archivo como zip y mandaste este paquete a http://marketplace.firefox.com.
+
+En caso que hayas elegido que tu aplicación será Aplicación remota, necesitaras establecer el atributo "install_button" en el package.json como true, de otro modo, si queres que sea una aplicación empaquetada, pon el valor de "install_button" a false.
