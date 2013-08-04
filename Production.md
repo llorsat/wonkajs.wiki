@@ -17,4 +17,6 @@ deploy:
   manifest.webapp
 ```
 
+If you define on **package.json** the [i18n support](), deploy also will copy the languages folder into deploy folder, so don't worry, i18n will be there.
+
 You can upload this folder to any static content server and there you go, your new application will work. Congratulations!
