@@ -9,7 +9,6 @@
 * [Components](http://github.com/llorsat/wonkajs/wiki/Components)
 * [3th party libraries](http://github.com/llorsat/wonkajs/wiki/3th-party-libraries)
 * [Wonka modules aka Candies](http://github.com/llorsat/wonkajs/wiki/Candies)
-* [Firefox OS support](https://github.com/llorsat/wonkajs/wiki/Firefox-OS-Support)
 * [Production](http://github.com/llorsat/wonkajs/wiki/Production)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
 
