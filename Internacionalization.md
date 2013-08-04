@@ -1,4 +1,4 @@
-To make internacionalization(i18n) works, just edit the **package.json** file, all you have to do is add the languages code to support on the section settings.i18n.languages, for example:
+To make internacionalization(i18n) works, just edit the **package.json** file, all you have to do is add an object i18n with a key languages that will be an array of languages code to support by your project, for example:
 
 ```json
 {
