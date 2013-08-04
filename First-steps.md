@@ -346,6 +346,6 @@ Firefox OS allow you to install application on device in two ways, one is an hos
 
 Hosted app means that your project is on the web.
 
-Packaged app means that you have zipped your project and upload it to marketplace.firefox.com.
+Packaged app means that you have zipped your project and upload it to http://marketplace.firefox.com.
 
 In case you determine that your application will be an hosted app, you need to set the attribute "install_button" on the **package.json** as true, otherwise, if you want your app as packaged app, set the "install_button" to false.
