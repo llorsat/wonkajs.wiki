@@ -10,7 +10,7 @@ $ wonkajs candy auth
 
 We have a candies repository index on http://candies.wonkajs.com, where you can find many candies for any porpuse.
 
-We have two categories for the candies **app** and **library**.
+We have two categories for the candies **app** and **lib**.
 
 ### Candy app
 
