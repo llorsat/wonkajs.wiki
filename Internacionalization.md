@@ -6,7 +6,6 @@ To make internacionalization(i18n) works, just edit the **package.json** file, a
     ...
     "i18n": {
       "languages": [
-        //By default the project support english, let's add "es"
         "en",
         "es"
       ],
