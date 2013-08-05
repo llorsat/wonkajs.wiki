@@ -1,30 +1,35 @@
-En wonka, puedes instalar aplicaciones de terceros, también conocidas como CANDIES, para cualquier proposito.
+En Wonka puedes instalar modulos de terceros conocidos como CANDIES, para muchos propositos.
 
-Instalar candies es muy fácil:
+Instalar candies es fácil:
 
 ```sh
-wonkajs candy auth
+$ wonkajs candy auth
 ```
 
-Tenemos un repositorio de candies en http://candies.wonkajs.com
+**Considera** que si el candy que has instalado incluye hojas de estilo, tiene que importarlos en **stylesheets/ui.less**.
 
-Si quiere subir algún candy para algún proposito,sigue las siguientes instrucciones:
+Tenemos un repositorio de candies en http://candies.wonkajs.com, donde puedes encontrar candies para propositos multiples.
 
-Crea una aplicación que funcione dentro de un proyecto de wonka, coloca tus hojas de estilo, tus imagenes, fuentes, bibliotecas, todo, como comunmente harías en un proyecto.
+Tenemos dos categorías para los candies **app** y **lib**.
 
-Luego, si quieres crear un candy, necesitas escribir en la carpeta de aplicación un archivo package.json, donde estableceras que hojas de estilos, fuentes, imagenes y bibliotecas serán importadas, por ejemplo:
+### Candy app
+
+Para construir un candy app, tienes que crear una aplicación con el comando **app**, coloca las bibliotecas, hojas de estilo, fuentes e imagenes en su respectiva carpeta.
+
+Entonces, para crear tu candy, necesitarás escribir un archivo package.json dentro de la carpeta de tu app, donde estableceremos que hojas de estilos, fuentes, imagenes y bibliotecas serán importadas, por ejemplo:
 
 ```json
 {
   "name": "auth",
-  "description": "Modulo de autenticacion para wonka.js",
+  "description": "Authentication module for wonka.js",
   "version": "0.0.1",
   "author": "@jceb",
   "homepage": "",
   "_id": "auth@0.0.1",
   "resources": {
-    "images": [],
-    "fonts": [],
+    "images": [
+      "auth"
+    ],
     "stylesheets": [
       "auth"
     ]
@@ -35,14 +40,48 @@ Luego, si quieres crear un candy, necesitas escribir en la carpeta de aplicació
 }
 ```
 
-Por último corre, en el directorio del proyecto el comando:
+Entonces corre desde el directorio de tu proyecto, el comando:
 
 ```sh
 $ wonkajs package auth
 ```
 
-Y finalmente necesitarás versionar tu carpeta con git y subirla a github.com.
+Y entonces deberás versionar la carpeta de tu app con git y pushear a http://github.com.
 
-Si quieres registrar tu paquete como candy, solo dirigete a http://candies.wonkajs.com, llena el formulario y eso es todo.
+Si quieres registrar tu paquete como un candy, solo dirigete a http://candies.wonkajs.com, llena el formulario y eso es todo.
 
-Ahora quien quiera puede instalar tu candy en su proyecto :).
+Ahora quien quiera puede instalar tu candy en su proyecto.
+
+### Candy lib
+
+Para construir un Candy lib, hay una pequeña diferencia, tienes que crear una carpeta en tu proyecto(Por ejemplo: bootstrap), entonces coloca tus bibliotecas, hojas de estilo, imagenes y fuentes en sus respectivas carpetas, escribe en esta carpeta el archivo package.json:
+
+```json
+{
+  "name": "bootstrap",
+  "description": "Bootstrap for wonka.js",
+  "version": "0.0.1",
+  "author": "@jceb",
+  "homepage": "",
+  "_id": "bootstrap@0.0.1",
+  "resources": {
+    "images": [
+      "bootstrap"
+    ],
+    "stylesheets": [
+      "bootstrap"
+    ]
+  },
+  "libraries": [
+    "bootstrap"
+  ],
+}
+```
+
+Finalmente escribe el comando:
+
+```sh
+$ wonkajs package bootstrap
+```
+
+Con esto, todas las bibliotecas, hojas de estilos, fuentes e imagenes serán importadas dentro de tu carpeta, ahora versioniza con git esta carpeta y subela a http://github.com. Por último registralo en http://candies.wonkajs.com y listo.
