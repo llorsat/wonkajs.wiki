@@ -4,12 +4,11 @@ The file that define our project and that include the settings is the **package.
 The api url base where you could connect your project
 ## settings.i18n
 Object that include the definition for i18n support, this attribute include others:
-
-### languages
+### settings.i18n.languages
 Array with language iso code, that would be supported.
-### files
+### settings.i18n.files
 file extension where wonka will search for i18n strings.
-### blacklist
+### settings.i18n.blacklist
 directories where wonka wont search for i18n strings
 ### settings.deploy.folders
 Array with folder names on project root that will be copied when deploy is generated, the folders allowed on project are "images", "fonts", "icons", the folders "stylesheets", "libraries", "root", "core" aren't necessary to add it, if you need to add another folder excluding them, just do it.
