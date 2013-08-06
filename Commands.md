@@ -1,4 +1,4 @@
-```sh
+```
 Wonkajs frontend framework for backend developers
 
 {usage} wonkajs subcommand [options]
