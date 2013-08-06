@@ -8,6 +8,7 @@
 * [Bibliotecas de terceros](http://github.com/llorsat/wonkajs/wiki/Bibliotecas-de-terceros)
 * [Módulos Wonka, Candies](http://github.com/llorsat/wonkajs/wiki/Dulces)
 * [Producción](http://github.com/llorsat/wonkajs/wiki/Producción)
+* [Comandos](https://github.com/llorsat/wonkajs/wiki/Commands)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
 
 #### Documentación de terceros
