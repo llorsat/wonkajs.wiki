@@ -10,6 +10,7 @@
 * [3th party libraries](http://github.com/llorsat/wonkajs/wiki/3th-party-libraries)
 * [Wonka modules aka Candies](http://github.com/llorsat/wonkajs/wiki/Candies)
 * [Production](http://github.com/llorsat/wonkajs/wiki/Production)
+* [package.json attributes](http://github.com/llorsat/wonkajs/wiki/packagejson)
 * [Commands Reference](http://github.com/llorsat/wonkajs/wiki/commands)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
 
