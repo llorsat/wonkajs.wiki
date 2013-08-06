@@ -1,5 +1,5 @@
 ```
-Wonkajs frontend framework for backend developers
+Wonkajs - Write javascript webapps right, easy and fast.
 
 {usage} wonkajs subcommand [options]
 
