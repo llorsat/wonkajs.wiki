@@ -4,7 +4,9 @@ Wonka.js no es un framework node.js, pero ha sido construido con ayuda de node.j
 
 [Sigue estas instrucciones para instalar node.js y npm en tu sistema operativo.](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
-Ahora que ya tienes node.js, falta instalar wonka.js, en tu consola escribe lo siguiente:
+También necesitaras instalar [git](http://git-scm.com)
+
+Ahora que ya tienes node.js y git, falta instalar wonka.js, en tu consola escribe lo siguiente:
 
 ```sh
 $ sudo npm install -g wonkajs
