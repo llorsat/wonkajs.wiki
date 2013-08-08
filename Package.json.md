@@ -15,3 +15,5 @@ directories where wonka wont search for i18n strings
 Array with folder names on project root that will be copied when deploy is generated, the folders allowed on project are "images", "fonts", "icons", the folders "stylesheets", "libraries", "root", "core" aren't necessary to add it, if you need to add another folder excluding them, just do it.
 ## settings.session_engine
 The engine that would manage the sessions, by default is "localStorage", but you can set the "sessionStorage" if you want.
+## settings.auth_module
+The application that will have the user object that will be used for the session management.
