@@ -339,15 +339,3 @@ And finally, we modify the template **books/templates/main.hbs** as follow:
 ```
 
 Now load the url http://localhost:9300/#books, type a book name and then press ENTER, this name must be added to the books list below and the textfield must be cleared.
-
-### Firefox OS support
-
-Wonka.js since version 1.2.1 give support to firefox os, we've been working to enhance this feature and right now you can enjoy this awesome work.
-
-Firefox OS allow you to install application on device in two ways, one is an hosted app and another is the packaged app.
-
-Hosted app means that your project is on the web.
-
-Packaged app means that you have zipped your project and upload it to http://marketplace.firefox.com.
-
-In case you determine that your application will be an hosted app, you need to set the attribute "install_button" on the **package.json** as true, otherwise, if you want your app as packaged app, set the "install_button" to false.
