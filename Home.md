@@ -4,6 +4,7 @@
 
 > Wonka.js allow you to write modularized webapps while development and for production compress your project to upload.
 
+#### Getting started
 * [First steps](http://github.com/llorsat/wonkajs/wiki/First-steps)
 * [Internacionalization](http://github.com/llorsat/wonkajs/wiki/Internacionalization)
 * [Components](http://github.com/llorsat/wonkajs/wiki/Components)
@@ -14,6 +15,16 @@
 * [Project configuration](https://github.com/llorsat/wonkajs/wiki/Package.json)
 * [Commands Reference](http://github.com/llorsat/wonkajs/wiki/commands)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
+
+#### How to
+* [Create a template](http://github.com/llorsat/wonkajs/wiki/Create-template)
+* [Create a view](http://github.com/llorsat/wonkajs/wiki/Create-view)
+* [Create a model](http://github.com/llorsat/wonkajs/wiki/Create-model)
+* [Connect model to api](http://github.com/llorsat/wonkajs/wiki/Connect-model-to-api)
+* [Create a collection](http://github.com/llorsat/wonkajs/wiki/Create-collection)
+* [Connect collection to api](http://github.com/llorsat/wonkajs/wiki/Connect-model-to-api)
+* [Write custom authentication module](http://github.com/llorsat/wonkajs/wiki/custom-auth-module)
+* [Write a candy](http://github.com/llorsat/wonkajs/wiki/write-candy)
 
 #### 3th party documentation
 
