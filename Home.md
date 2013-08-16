@@ -22,7 +22,7 @@
 * [Create a model](http://github.com/llorsat/wonkajs/wiki/Create-model)
 * [Connect model to api](http://github.com/llorsat/wonkajs/wiki/Connect-model-to-api)
 * [Create a collection](http://github.com/llorsat/wonkajs/wiki/Create-collection)
-* [Connect collection to api](http://github.com/llorsat/wonkajs/wiki/Connect-model-to-api)
+* [Connect collection to api](http://github.com/llorsat/wonkajs/wiki/Connect-collection-to-api)
 * [Write custom authentication module](http://github.com/llorsat/wonkajs/wiki/custom-auth-module)
 * [Write a candy](http://github.com/llorsat/wonkajs/wiki/write-candy)
 
