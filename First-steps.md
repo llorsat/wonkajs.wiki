@@ -18,7 +18,7 @@ At the end, verify that wonka has been installed successfuly:
 $ wonkajs --version
 ```
 
-This command must return the version number 1.2.1.
+This command must return the version number 1.6.0.
 
 ### Create new project
 
