@@ -1,4 +1,4 @@
-[Documentación en español](https://github.com/llorsat/wonkajs/wiki/Documentaci%C3%B3n)
+[Documentación en español](https://github.com/llorsat/wonkajs/wiki/Documentaci%C3%B3n) [Not supported actually]
 
 > Wonka.js is a javascript client-side framework MVC like, built to enhance the frontend development, prioring team work and clean code.
 
