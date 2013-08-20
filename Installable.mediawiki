@@ -8,5 +8,6 @@ This is the status:
 +---------------------+-----------------+----------+
 | Firefox Marketplace | #45             | Resolved |
 | Google Chrome store | #51             | Open     |
+| iOS marketplace link| None            | Pending  |
 +---------------------+-----------------+----------+
 ```
