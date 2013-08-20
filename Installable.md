@@ -2,8 +2,9 @@ On wonka.js you can make your application installable on popular webapps stores 
 
 This is the status:
 
-|Store|Issue|Status|
--------------------
-|Google|#|Open|
--------------------
-|Firefox Marketplace|#|Resolved|
+|Store               |Issue |Status   |
++--------------------+------+---------+
+|Google              |      |Open     |
++--------------------+------+---------+
+|Firefox Marketplace |      |Resolved |
++--------------------+------+---------+
