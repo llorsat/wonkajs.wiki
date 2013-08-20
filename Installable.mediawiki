@@ -2,13 +2,11 @@ On wonka.js you can make your application installable on popular webapps stores 
 
 This is the status:
 
-Hola | ABC | ASDAS
------|-----|------
-
 ```
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
++---------------------+-----------------+----------+
+| Store               | Issue           | Status   |
++---------------------+-----------------+----------+
+| Firefox Marketplace | #               | Resolved |
+| Google Chrome store |                 | Open     |
++---------------------+-----------------+----------+
 ```
