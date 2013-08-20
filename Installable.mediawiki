@@ -6,7 +6,7 @@ This is the status:
 +---------------------+-----------------+----------+
 | Store               | Issue           | Status   |
 +---------------------+-----------------+----------+
-| Firefox Marketplace | #               | Resolved |
-| Google Chrome store |                 | Open     |
+| Firefox Marketplace | #45             | Resolved |
+| Google Chrome store | #51             | Open     |
 +---------------------+-----------------+----------+
 ```
