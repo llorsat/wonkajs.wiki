@@ -1,6 +1,6 @@
 ### Install
 
-Wonka.js is not a node.js framework, but has been built with their help so you need to install node.js and npm to make it work.
+Wonka.js is not a backend framework, but has been built with their help so you need to install node.js and npm to make it works.
 
 [Follow these instructions to install node.js and npm on your OS](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
