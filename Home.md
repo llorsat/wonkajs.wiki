@@ -16,6 +16,16 @@ When you want send to production, wonka help you compiling the project, all you 
 
 Wonka is ready for fun, has inside i18n support, user session manager, write your stylesheets as less, urls client-side authentication restriction engine, dynamic routes with backbone, views, templates with handlebars, manage your data with models and collections, you can install 3th party modules(candies) with just one command(http://candies.wonkajs.com), you can create modules inside your project(apps) easy, test with a development server and launch to production compressing all your project in just 3 tiny files. Also on wonka we have an installation engine to help you make, if you want, your project installable on popular webapps marketplace actually([Check status of this feature](https://github.com/llorsat/wonkajs/wiki/Installable)).
 
+#### Kill features
+
+* i18n.
+* 3th party modules.
+* Launch to production with your code compressed.
+* Routes.
+* Namespaces.
+* Command line assistant.
+* Development on modules.
+* Firefox OS support.
 
 #### Getting started
 * [First steps](http://github.com/llorsat/wonkajs/wiki/First-steps)
