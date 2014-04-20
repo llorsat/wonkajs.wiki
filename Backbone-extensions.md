@@ -28,12 +28,6 @@ Serialize the model params attribute. It means, convert an object to a querystri
 ### getOrElse
 Return any attribute value with the name passed or the default value passed.
 
-### containsValue
-Return true if any attribute value on the model is equals to the value passed.
-
-### match
-Return true if any attribute value on the model match with the text passed.
-
 ### toJSON
 Convert all the children attributes models or collections to json objects.
 
