@@ -1,4 +1,4 @@
-### Firefox OS support
+### Firefox OS support [Not supported since 1.7.0]
 
 Wonka.js since version 1.2.1 give support to firefox os, we've been working to enhance this feature and right now you can enjoy this awesome work.
 
