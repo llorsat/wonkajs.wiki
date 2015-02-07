@@ -25,7 +25,6 @@ Wonka is ready for fun, has inside i18n support, user session manager, write you
 * Namespaces.
 * Command line assistant.
 * Development on modules.
-* Firefox OS support.
 
 #### Getting started
 * [First steps](http://github.com/llorsat/wonkajs/wiki/First-steps)
@@ -34,7 +33,6 @@ Wonka is ready for fun, has inside i18n support, user session manager, write you
 * [3th party libraries](http://github.com/llorsat/wonkajs/wiki/3th-party-libraries)
 * [Wonka modules aka Candies](http://github.com/llorsat/wonkajs/wiki/Candies)
 * [Production](http://github.com/llorsat/wonkajs/wiki/Production)
-* [Firefox OS](https://github.com/llorsat/wonkajs/wiki/FXOS)
 * [Project configuration](https://github.com/llorsat/wonkajs/wiki/Package.json)
 * [Commands Reference](http://github.com/llorsat/wonkajs/wiki/commands)
 * [API Reference](http://wonkajs.turnapi.com/docs/html/1.0)
