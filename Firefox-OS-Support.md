@@ -1,4 +1,4 @@
-Wonka.js make by default your application supported for Firefox OS.
+Wonka.js make by default your application supported for Firefox OS. [Not supported since 1.7.0]
 
 ## Initialize
 
